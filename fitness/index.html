@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA FIT — Moda Fitness Feminina | Conjuntos, Leggings e Tops para Treino</title>
+    <meta name="description" content="Loja oficial Aura Fit de moda fitness feminina em poliamida premium. Conjuntos, leggings zero transparência, tops e shorts em rosa, roxo e lavanda. Frete grátis acima de R$ 299.">
+
+    <!-- Google Fonts: Outfit (Moderno & Atlético) + Plus Jakarta Sans (Clean E-commerce) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Barra Promocional Rosa & Roxo -->
+    <div class="promo-bar">
+        <div class="container promo-bar__inner">
+            <span>FRETE GRÁTIS ACIMA DE R$ 299</span>
+            <span class="promo-dot">•</span>
+            <span>USE O CUPOM <strong>AURA10</strong> E GANHE 10% OFF</span>
+            <span class="promo-dot">•</span>
+            <span>ATÉ 6X SEM JUROS NO CARTÃO</span>
+        </div>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#inicio" class="brand" aria-label="Aura Fit Início">
+                <span class="brand__mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="auraGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#EC4899"/>
+                                <stop offset="1" stop-color="#7C3AED"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="40" height="40" rx="12" fill="url(#auraGrad)"/>
+                        <path d="M20 8L30 31H24.6L22.6 26H17.4L15.4 31H10L20 8ZM18.8 22H21.2L20 18.6L18.8 22Z" fill="#FFFFFF"/>
+                    </svg>
+                </span>
+                <span class="brand__label">
+                    <strong>AURA<span>FIT</span></strong>
+                    <small>ACTIVEWEAR FEMININO</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav-drawer" aria-label="Navegação principal">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link active">Início</a></li>
+                    <li><a href="#colecao" class="nav__link">Coleção</a></li>
+                    <li><a href="#tecnologia" class="nav__link">Tecidos</a></li>
+                    <li><a href="#medidas" class="nav__link">Guia de Tamanhos</a></li>
+                    <li><a href="#depoimentos" class="nav__link">Avaliações</a></li>
+                    <li><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+                <button type="button" class="nav__close" id="nav-close" aria-label="Fechar menu">&times;</button>
+            </nav>
+
+            <div class="header__actions">
+                <button type="button" class="icon-btn" id="fav-filter-btn" title="Meus Favoritos" aria-label="Filtrar favoritos">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span class="counter-pill" id="fav-counter">0</span>
+                </button>
+
+                <button type="button" class="cart-trigger" id="cart-open-btn" aria-label="Abrir sacola de compras">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-trigger__text">Sacola</span>
+                    <span class="cart-trigger__badge" id="cart-counter">0</span>
+                </button>
+
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Editorial Rosa & Roxo -->
+        <section class="hero" id="inicio">
+            <div class="hero__glow hero__glow--pink" aria-hidden="true"></div>
+            <div class="hero__glow hero__glow--purple" aria-hidden="true"></div>
+
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <div class="hero__tag">
+                        <span class="tag-spark">✦</span>
+                        <span>NOVA COLEÇÃO POWER PINK & VIOLET 2026</span>
+                    </div>
+
+                    <h1 class="hero__title">
+                        TREINE FORTE.<br>
+                        SINTA-SE <span>INCRÍVEL</span><br>
+                        EM CADA MOVIMENTO.
+                    </h1>
+
+                    <p class="hero__desc">
+                        Roupas fitness femininas desenvolvidas em poliamida de alta compressão com
+                        <strong>zero transparência</strong>, toque macio e modelagem que valoriza o seu corpo na academia, corrida ou pilates.
+                    </p>
+
+                    <div class="hero__ctas">
+                        <a href="#colecao" class="btn btn--gradient btn--lg">
+                            <span>Explorar Coleção</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#medidas" class="btn btn--outline-light btn--lg">
+                            <span>Descobrir meu Tamanho</span>
+                        </a>
+                    </div>
+
+                    <div class="hero__perks">
+                        <div class="perk-item">
+                            <strong>0%</strong>
+                            <span>Transparência</span>
+                        </div>
+                        <div class="perk-item">
+                            <strong>UV50+</strong>
+                            <span>Proteção Solar</span>
+                        </div>
+                        <div class="perk-item">
+                            <strong>+15 mil</strong>
+                            <span>Clientes Felizes</span>
+                        </div>
+                        <div class="perk-item">
+                            <strong>1ª Troca</strong>
+                            <span>100% Grátis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="hero__card-frame">
+                        <img src="images/hero-conjunto-pink.jpg" alt="Modelo usando Conjunto Power Pink Aura Fit">
+                        <div class="hero__float-badge hero__float-badge--top">
+                            <span class="badge-dot"></span>
+                            <span>Mais Vendido • Poliamida 310g</span>
+                        </div>
+                        <div class="hero__float-badge hero__float-badge--bottom">
+                            <div>
+                                <strong>Conjunto Power Pink</strong>
+                                <span>6x de R$ 36,65 sem juros</span>
+                            </div>
+                            <button type="button" class="mini-buy-btn" onclick="openProductModal('conjunto-power-pink')">
+                                Ver Look
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faixa de Benefícios -->
+        <section class="highlights-strip" aria-label="Vantagens da loja">
+            <div class="container highlights-strip__grid">
+                <div class="hl-item">
+                    <span class="hl-icon">✦</span>
+                    <div>
+                        <strong>Envio em 24h</strong>
+                        <p>Para todo o Brasil</p>
+                    </div>
+                </div>
+                <div class="hl-item">
+                    <span class="hl-icon">✦</span>
+                    <div>
+                        <strong>10% OFF no PIX</strong>
+                        <p>Ou cupom AURA10</p>
+                    </div>
+                </div>
+                <div class="hl-item">
+                    <span class="hl-icon">✦</span>
+                    <div>
+                        <strong>Zero Transparência</strong>
+                        <p>Testado no agachamento</p>
+                    </div>
+                </div>
+                <div class="hl-item">
+                    <span class="hl-icon">✦</span>
+                    <div>
+                        <strong>Troca Facilitada</strong>
+                        <p>Até 30 dias sem custo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catálogo de Roupas Fitness -->
+        <section class="catalog-sec section" id="colecao">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-eyebrow">LOJA OFICIAL AURA FIT</span>
+                        <h2 class="sec-title">COLEÇÃO DE <span>TREINO</span></h2>
+                    </div>
+                    <p class="sec-subtitle">
+                        Escolha suas peças favoritas em tons de rosa, roxo, lavanda e preto. Selecione o tamanho e adicione direto na sua sacola.
+                    </p>
+                </div>
+
+                <!-- Abas de Categoria -->
+                <div class="cat-bar" role="tablist" aria-label="Categorias de roupas fitness">
+                    <button type="button" class="cat-pill active" data-cat="all" role="tab" aria-selected="true">
+                        Todos <span class="cat-count" data-cat-count="all">8</span>
+                    </button>
+                    <button type="button" class="cat-pill" data-cat="Conjuntos" role="tab" aria-selected="false">
+                        Conjuntos <span class="cat-count" data-cat-count="Conjuntos">3</span>
+                    </button>
+                    <button type="button" class="cat-pill" data-cat="Leggings" role="tab" aria-selected="false">
+                        Leggings <span class="cat-count" data-cat-count="Leggings">2</span>
+                    </button>
+                    <button type="button" class="cat-pill" data-cat="Tops" role="tab" aria-selected="false">
+                        Tops <span class="cat-count" data-cat-count="Tops">1</span>
+                    </button>
+                    <button type="button" class="cat-pill" data-cat="Blusas" role="tab" aria-selected="false">
+                        Blusas Dry-Fit <span class="cat-count" data-cat-count="Blusas">2</span>
+                    </button>
+                </div>
+
+                <!-- Barra de Filtros: Cor, Tamanho, Busca, Ordenação -->
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <div class="search-field">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" id="shop-search" placeholder="Buscar legging, conjunto, top, roxo, pink...">
+                        </div>
+
+                        <div class="color-filters" aria-label="Filtrar por cor">
+                            <span class="filter-mini-label">Cor:</span>
+                            <button type="button" class="color-dot active" data-color="all" title="Todas as cores">Todas</button>
+                            <button type="button" class="color-dot color-dot--pink" data-color="Rosa" title="Rosa / Pink" aria-label="Filtrar Rosa"></button>
+                            <button type="button" class="color-dot color-dot--purple" data-color="Roxo" title="Roxo / Lilás" aria-label="Filtrar Roxo"></button>
+                            <button type="button" class="color-dot color-dot--black" data-color="Preto" title="Preto / Grafite" aria-label="Filtrar Preto"></button>
+                        </div>
+
+                        <select id="shop-size" class="filter-select" aria-label="Filtrar por tamanho">
+                            <option value="all">Tamanho: Todos</option>
+                            <option value="P">Tamanho P</option>
+                            <option value="M">Tamanho M</option>
+                            <option value="G">Tamanho G</option>
+                            <option value="GG">Tamanho GG</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <span class="products-count" id="products-count">Mostrando <strong>8</strong> peças</span>
+                        <select id="shop-sort" class="filter-select" aria-label="Ordenar produtos">
+                            <option value="featured">Destaques</option>
+                            <option value="price-asc">Menor Preço</option>
+                            <option value="price-desc">Maior Preço</option>
+                            <option value="discount">Maior Desconto</option>
+                        </select>
+                        <button type="button" class="btn-clear" id="shop-clear-btn">Limpar</button>
+                    </div>
+                </div>
+
+                <!-- Grid de Produtos -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Populado via js/script.js -->
+                </div>
+
+                <!-- Estado Vazio -->
+                <div class="empty-state hidden" id="shop-empty">
+                    <h3>Nenhuma peça encontrada</h3>
+                    <p>Não encontramos looks com essa combinação de filtros. Limpe os filtros para ver toda a coleção!</p>
+                    <button type="button" class="btn btn--gradient" id="empty-clear-shop">Ver Coleção Completa</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tecnologia dos Tecidos -->
+        <section class="tech-sec section" id="tecnologia">
+            <div class="container tech-grid">
+                <div class="tech-visual">
+                    <div class="tech-img-wrap">
+                        <img src="images/banner-tech-fitness.jpg" alt="Kit treino feminino em tons de roxo e rosa">
+                        <div class="tech-floating-pill">
+                            <strong>Poliamida Premium 310g/m²</strong>
+                            <span>Toque gelado • Respirabilidade máxima</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-content">
+                    <span class="sec-eyebrow">ENGENHARIA TÊXTIL</span>
+                    <h2 class="sec-title">FEITO PARA O SEU <span>MELHOR TREINO</span></h2>
+                    <p class="tech-lead">
+                        Cada costura e gramatura da Aura Fit foi pensada para entregar segurança absoluta no treino pesado de pernas, corrida ou mobilidade — sem escorregar e sem ficar transparente.
+                    </p>
+
+                    <div class="tech-cards">
+                        <div class="tech-card">
+                            <span class="tech-num">01</span>
+                            <div>
+                                <h3>Zero Transparência Real</h3>
+                                <p>Fio de poliamida dupla face que mantém a cor vibrante mesmo no agachamento profundo.</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-card">
+                            <span class="tech-num">02</span>
+                            <div>
+                                <h3>Cós Alto Sculpt</h3>
+                                <p>Modela a cintura com conforto, não enrola durante abdominais e oferece sustentação firme.</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-card">
+                            <span class="tech-num">03</span>
+                            <div>
+                                <h3>Tecnologia Dry & UV50+</h3>
+                                <p>Evapora o suor rapidamente, evita odor e protege sua pele em treinos ao ar livre.</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-card">
+                            <span class="tech-num">04</span>
+                            <div>
+                                <h3>Durabilidade nas Lavagens</h3>
+                                <p>Não cria bolinhas, não desbota o rosa ou o roxo e mantém a elasticidade original.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guia de Tamanhos + Calculadora Interativa -->
+        <section class="size-sec section" id="medidas">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-eyebrow">CAIMENTO PERFEITO</span>
+                        <h2 class="sec-title">GUIA DE <span>TAMANHOS</span></h2>
+                    </div>
+                    <p class="sec-subtitle">
+                        Em dúvida entre dois tamanhos? Use nossa calculadora rápida abaixo para descobrir seu caimento ideal na Aura Fit.
+                    </p>
+                </div>
+
+                <div class="size-layout">
+                    <div class="size-table-card">
+                        <h3>Tabela de Medidas (cm)</h3>
+                        <div class="table-scroll">
+                            <table class="size-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tamanho</th>
+                                        <th>Manequim</th>
+                                        <th>Busto</th>
+                                        <th>Cintura</th>
+                                        <th>Quadril</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>P</strong></td>
+                                        <td>36 – 38</td>
+                                        <td>82 – 88 cm</td>
+                                        <td>64 – 70 cm</td>
+                                        <td>90 – 96 cm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>M</strong></td>
+                                        <td>40</td>
+                                        <td>89 – 95 cm</td>
+                                        <td>71 – 77 cm</td>
+                                        <td>97 – 103 cm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>G</strong></td>
+                                        <td>42 – 44</td>
+                                        <td>96 – 103 cm</td>
+                                        <td>78 – 86 cm</td>
+                                        <td>104 – 112 cm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>GG</strong></td>
+                                        <td>46 – 48</td>
+                                        <td>104 – 112 cm</td>
+                                        <td>87 – 96 cm</td>
+                                        <td>113 – 122 cm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="size-tip">Dica: Nossas peças possuem elastano de alta elasticidade. Se prefere compressão mais suave, opte pelo tamanho maior.</p>
+                    </div>
+
+                    <form class="size-calc-card" id="size-calc-form">
+                        <h3>Descubra seu Tamanho Ideal</h3>
+                        <p>Informe suas medidas aproximadas em centímetros:</p>
+
+                        <div class="calc-fields">
+                            <div class="c-field">
+                                <label for="calc-waist">Cintura (cm)</label>
+                                <input type="number" id="calc-waist" min="55" max="125" value="72" required>
+                            </div>
+                            <div class="c-field">
+                                <label for="calc-hip">Quadril (cm)</label>
+                                <input type="number" id="calc-hip" min="80" max="140" value="99" required>
+                            </div>
+                        </div>
+
+                        <div class="c-field">
+                            <label for="calc-fit">Preferência de caimento</label>
+                            <select id="calc-fit">
+                                <option value="normal">Ajustado / Compressão Ideal</option>
+                                <option value="conforto">Mais Soltinho / Conforto</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn--gradient btn--full">Calcular Meu Tamanho</button>
+
+                        <div class="calc-result" id="calc-result">
+                            <span>Tamanho recomendado para você:</span>
+                            <strong id="calc-result-size">M (Manequim 40)</strong>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="reviews-sec section" id="depoimentos">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-eyebrow">QUEM TREINA DE AURA FIT</span>
+                        <h2 class="sec-title">AMADO POR <span>+15 MIL MULHERES</span></h2>
+                    </div>
+                    <p class="sec-subtitle">Avaliação média 4,9★ verificada em compras reais de conjuntos, leggings e tops.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-top">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified-badge">Compra Verificada</span>
+                        </div>
+                        <p>"O Conjunto Power Pink é simplesmente perfeito! Fiz treino pesado de agachamento e leg press e ficou ZERO transparente. O tecido tem um toque gelado maravilhoso."</p>
+                        <div class="review-author">
+                            <strong>Camila Nogueira</strong>
+                            <span>Comprou: Conjunto Power Pink (M)</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified-badge">Compra Verificada</span>
+                        </div>
+                        <p>"Apaixonada pelo conjunto biker lavanda! O short não fica subindo na coxa enquanto corro na esteira e a cor roxa/lilás pessoalmente é ainda mais linda."</p>
+                        <div class="review-author">
+                            <strong>Juliana Mendes</strong>
+                            <span>Comprou: Conjunto Biker Lavanda (P)</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified-badge">Compra Verificada</span>
+                        </div>
+                        <p>"A legging fúcsia modela muito a cintura e o envio chegou em 2 dias com um cheirinho delicioso na caixa. Já quero mais três looks da coleção nova!"</p>
+                        <div class="review-author">
+                            <strong>Beatriz Almeida</strong>
+                            <span>Comprou: Legging Sculpt Fúcsia (G)</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clube VIP / Contato -->
+        <section class="contact-sec section" id="contato">
+            <div class="container">
+                <div class="vip-banner">
+                    <div class="vip-banner__copy">
+                        <span class="sec-eyebrow sec-eyebrow--light">ATENDIMENTO & CLUBE AURA</span>
+                        <h2>PRECISA DE AJUDA PARA MONTAR SEU LOOK DE TREINO?</h2>
+                        <p>
+                            Nossa consultora de moda fitness te ajuda pelo WhatsApp a escolher tamanho, combinações de rosa e roxo e fechar seu pedido com o cupom <strong>AURA10</strong>.
+                        </p>
+                        <div class="vip-info-row">
+                            <button type="button" class="copy-pill" data-copy="(11) 97777-4500">WhatsApp: (11) 97777-4500</button>
+                            <button type="button" class="copy-pill" data-copy="AURA10">Copiar Cupom: AURA10</button>
+                            <button type="button" class="copy-pill" data-copy="@aurafit.oficial">@aurafit.oficial</button>
+                        </div>
+                    </div>
+
+                    <form class="vip-form" id="vip-contact-form">
+                        <h3>Fale com Nossa Consultora</h3>
+                        <div class="c-field">
+                            <label for="vip-name">Seu nome *</label>
+                            <input type="text" id="vip-name" placeholder="Como podemos te chamar?" required>
+                        </div>
+                        <div class="c-field">
+                            <label for="vip-phone">Seu WhatsApp *</label>
+                            <input type="tel" id="vip-phone" placeholder="(11) 99999-9999" required>
+                        </div>
+                        <div class="c-field">
+                            <label for="vip-msg">O que você procura?</label>
+                            <textarea id="vip-msg" rows="3" placeholder="Ex: Quero um conjunto rosa tamanho M para musculação..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--gradient btn--full">Chamar no WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="#inicio" class="brand">
+                        <span class="brand__mark" aria-hidden="true">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="auraGradF" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#EC4899"/>
+                                        <stop offset="1" stop-color="#7C3AED"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="40" height="40" rx="12" fill="url(#auraGradF)"/>
+                                <path d="M20 8L30 31H24.6L22.6 26H17.4L15.4 31H10L20 8ZM18.8 22H21.2L20 18.6L18.8 22Z" fill="#FFFFFF"/>
+                            </svg>
+                        </span>
+                        <span class="brand__label">
+                            <strong>AURA<span>FIT</span></strong>
+                            <small>ACTIVEWEAR FEMININO</small>
+                        </span>
+                    </a>
+                    <p class="footer__desc">
+                        Moda fitness feminina feita para valorizar sua força, confiança e estilo dentro e fora da academia.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#colecao" data-footer-cat="Conjuntos">Conjuntos Fitness</a></li>
+                        <li><a href="#colecao" data-footer-cat="Leggings">Leggings Zero Transparência</a></li>
+                        <li><a href="#colecao" data-footer-cat="Tops">Tops de Sustentação</a></li>
+                        <li><a href="#colecao" data-footer-cat="Blusas">Blusas Dry-Fit</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li>Seg a Sáb: 9h às 19h</li>
+                        <li>WhatsApp: (11) 97777-4500</li>
+                        <li>oi@aurafit.com.br</li>
+                        <li>São Paulo — SP • Envio Nacional</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 Aura Fit Moda Fitness Feminina Ltda. Todos os direitos reservados.</p>
+                <p>PIX • Cartão até 6x s/ juros • Troca Grátis</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Quick View do Produto -->
+    <div class="modal-backdrop hidden" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="pm-close" aria-label="Fechar produto">&times;</button>
+            <div class="modal-body" id="pm-body">
+                <!-- Populado dinamicamente pelo JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Drawer Lateral da Sacola de Compras -->
+    <div class="drawer-backdrop hidden" id="cart-drawer-backdrop">
+        <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de compras">
+            <div class="cart-drawer__head">
+                <h3>Sua Sacola (<span id="drawer-count">0</span>)</h3>
+                <button type="button" class="drawer-close" id="cart-close-btn" aria-label="Fechar sacola">&times;</button>
+            </div>
+
+            <!-- Barra de Progresso Frete Grátis -->
+            <div class="shipping-bar">
+                <p id="shipping-text">Adicione <strong>R$ 299,00</strong> para ganhar <strong>Frete Grátis</strong>!</p>
+                <div class="shipping-track">
+                    <div class="shipping-fill" id="shipping-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <!-- Lista de Itens -->
+            <div class="cart-items" id="cart-items">
+                <!-- Populado pelo JS -->
+            </div>
+
+            <!-- Rodapé da Sacola -->
+            <div class="cart-drawer__foot">
+                <div class="coupon-row">
+                    <input type="text" id="coupon-input" placeholder="Cupom (use AURA10)">
+                    <button type="button" class="coupon-btn" id="coupon-apply-btn">Aplicar</button>
+                </div>
+
+                <div class="cart-totals">
+                    <div><span>Subtotal</span><strong id="cart-subtotal">R$ 0,00</strong></div>
+                    <div class="discount-line hidden" id="cart-discount-row"><span>Desconto (AURA10)</span><strong id="cart-discount">- R$ 0,00</strong></div>
+                    <div><span>Frete</span><strong id="cart-shipping">A calcular</strong></div>
+                    <div class="total-line"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+                </div>
+
+                <button type="button" class="btn btn--gradient btn--full" id="checkout-wa-btn">
+                    Finalizar Pedido no WhatsApp
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <button type="button" class="wa-fab" onclick="openAuraWhatsApp('Olá! Vim pela loja Aura Fit e quero ajuda para escolher meus looks de treino!')" aria-label="Atendimento no WhatsApp">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </button>
+
+    <!-- Toasts -->
+    <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

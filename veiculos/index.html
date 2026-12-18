@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX MOTORS — Catálogo de Veículos Esportivos & Performance</title>
+    <meta name="description" content="Revenda especializada em veículos esportivos, supercarros e SUVs de alta performance com laudo cautelar 100% aprovado. Conheça nosso catálogo exclusivo.">
+
+    <!-- Google Fonts: Barlow Condensed (Display Motorsport), Chakra Petch (Telemetria), Inter (UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Fixo -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#inicio" class="brand" aria-label="Apex Motors Início">
+                <span class="brand__emblem" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 32L18 8H26L12 32H4Z" fill="#E10600"/>
+                        <path d="M18 32L27 16H36L27 32H18Z" fill="#F8FAFC"/>
+                        <path d="M11 26H31L29 29H9L11 26Z" fill="#E10600"/>
+                    </svg>
+                </span>
+                <span class="brand__text">
+                    <strong>APEX<span>MOTORS</span></strong>
+                    <small>PERFORMANCE GARAGE</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link active">Início</a></li>
+                    <li><a href="#catalogo" class="nav__link">Catálogo</a></li>
+                    <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+                    <li><a href="#simulador" class="nav__link">Financiamento</a></li>
+                    <li><a href="#sobre" class="nav__link">Showroom</a></li>
+                    <li><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+                <button class="nav__close" id="nav-close" aria-label="Fechar menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </nav>
+
+            <div class="header__actions">
+                <button class="btn-icon-fav" id="btn-favorites-filter" title="Ver meus favoritos" aria-label="Filtrar veículos favoritos">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span class="fav-badge" id="fav-count">0</span>
+                </button>
+                <a href="#contato" class="btn btn--racing btn--sm header__cta" onclick="openWhatsApp('Olá! Gostaria de falar com um consultor da Apex Motors sobre os veículos esportivos em estoque.'); return false;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span>Consultor VIP</span>
+                </a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero__bg">
+                <img src="images/hero-gt3rs.jpg" alt="Porsche 911 GT3 RS em estúdio esportivo" class="hero__bg-img">
+                <div class="hero__overlay"></div>
+                <div class="hero__grid-lines" aria-hidden="true"></div>
+            </div>
+
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <span class="pulse-dot"></span>
+                        <span>SHOWROOM PERFORMANCE • AV. EUROPA, SÃO PAULO</span>
+                    </div>
+
+                    <h1 class="hero__title">
+                        POTÊNCIA.<br>
+                        PRECISÃO.<br>
+                        <span class="accent">PROCEDÊNCIA.</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Curadoria exclusiva de esportivos, supercarros e SUVs de alta performance.
+                        Cada unidade passa por perícia técnica de 180 pontos e entrega imediata em todo o Brasil.
+                    </p>
+
+                    <div class="hero__buttons">
+                        <a href="#catalogo" class="btn btn--racing btn--lg">
+                            <span>Explorar Catálogo</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#simulador" class="btn btn--outline btn--lg">
+                            <span>Simular Financiamento</span>
+                        </a>
+                    </div>
+
+                    <!-- Telemetry KPIs -->
+                    <div class="hero__telemetry">
+                        <div class="telemetry-item">
+                            <span class="telemetry-value">+480</span>
+                            <span class="telemetry-label">Esportivos Entregues</span>
+                        </div>
+                        <div class="telemetry-divider" aria-hidden="true"></div>
+                        <div class="telemetry-item">
+                            <span class="telemetry-value">100%</span>
+                            <span class="telemetry-label">Laudo Cautelar Aprovado</span>
+                        </div>
+                        <div class="telemetry-divider" aria-hidden="true"></div>
+                        <div class="telemetry-item">
+                            <span class="telemetry-value">180</span>
+                            <span class="telemetry-label">Itens Inspecionados</span>
+                        </div>
+                        <div class="telemetry-divider" aria-hidden="true"></div>
+                        <div class="telemetry-item">
+                            <span class="telemetry-value">4.9★</span>
+                            <span class="telemetry-label">Satisfação VIP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra de Busca Rápida integrada -->
+            <div class="container hero__search-wrap">
+                <form class="quick-search" id="quick-search-form" aria-label="Busca rápida de veículos">
+                    <div class="quick-search__field">
+                        <label for="hero-search-input">Buscar modelo ou versão</label>
+                        <input type="text" id="hero-search-input" placeholder="Ex: 911 GTS, M4, RS Q8, Ferrari...">
+                    </div>
+                    <div class="quick-search__field">
+                        <label for="hero-brand-select">Marca</label>
+                        <select id="hero-brand-select">
+                            <option value="all">Todas as Marcas</option>
+                            <option value="Porsche">Porsche</option>
+                            <option value="BMW">BMW M</option>
+                            <option value="Audi">Audi Sport</option>
+                            <option value="Mercedes-AMG">Mercedes-AMG</option>
+                            <option value="Ferrari">Ferrari</option>
+                            <option value="Ford">Ford Performance</option>
+                        </select>
+                    </div>
+                    <div class="quick-search__field">
+                        <label for="hero-category-select">Categoria</label>
+                        <select id="hero-category-select">
+                            <option value="all">Todas Categorias</option>
+                            <option value="Superesportivos">Superesportivos</option>
+                            <option value="Coupés">Coupés</option>
+                            <option value="SUVs Esportivos">SUVs Esportivos</option>
+                            <option value="Sedãs Performance">Sedãs Performance</option>
+                            <option value="Conversíveis">Conversíveis</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn--racing quick-search__btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <span>Encontrar</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Faixa de Marcas -->
+        <section class="brands-strip" aria-label="Marcas em destaque">
+            <div class="container">
+                <div class="brands-strip__list">
+                    <button class="brand-chip" data-brand="Porsche">PORSCHE</button>
+                    <button class="brand-chip" data-brand="BMW">BMW M</button>
+                    <button class="brand-chip" data-brand="Audi">AUDI SPORT</button>
+                    <button class="brand-chip" data-brand="Mercedes-AMG">MERCEDES-AMG</button>
+                    <button class="brand-chip" data-brand="Ferrari">FERRARI</button>
+                    <button class="brand-chip" data-brand="Ford">FORD PERFORMANCE</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catálogo de Veículos -->
+        <section class="catalog section" id="catalogo">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">ESTOQUE SELECIONADO</span>
+                        <h2 class="section-title">CATÁLOGO DE <span>PERFORMANCE</span></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Unidades selecionadas a dedo com baixa quilometragem, histórico em concessionária e pronta entrega.
+                    </p>
+                </div>
+
+                <!-- Filtros por Categoria -->
+                <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filtrar por categoria">
+                    <button class="cat-tab active" data-category="all" role="tab" aria-selected="true">
+                        Todos <span class="tab-count" data-count="all">6</span>
+                    </button>
+                    <button class="cat-tab" data-category="Superesportivos" role="tab" aria-selected="false">
+                        Superesportivos <span class="tab-count" data-count="Superesportivos">2</span>
+                    </button>
+                    <button class="cat-tab" data-category="Coupés" role="tab" aria-selected="false">
+                        Coupés <span class="tab-count" data-count="Coupés">3</span>
+                    </button>
+                    <button class="cat-tab" data-category="SUVs Esportivos" role="tab" aria-selected="false">
+                        SUVs Esportivos <span class="tab-count" data-count="SUVs Esportivos">1</span>
+                    </button>
+                    <button class="cat-tab" data-category="Sedãs Performance" role="tab" aria-selected="false">
+                        Sedãs Performance <span class="tab-count" data-count="Sedãs Performance">1</span>
+                    </button>
+                    <button class="cat-tab" data-category="Conversíveis" role="tab" aria-selected="false">
+                        Conversíveis <span class="tab-count" data-count="Conversíveis">1</span>
+                    </button>
+                </div>
+
+                <!-- Barra de Controles Avançados -->
+                <div class="catalog-toolbar">
+                    <div class="toolbar-left">
+                        <div class="search-box">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" id="catalog-search" placeholder="Filtrar por modelo, motor, cor...">
+                        </div>
+
+                        <select id="catalog-brand" class="toolbar-select" aria-label="Filtrar por marca">
+                            <option value="all">Todas as Marcas</option>
+                            <option value="Porsche">Porsche</option>
+                            <option value="BMW">BMW M</option>
+                            <option value="Audi">Audi Sport</option>
+                            <option value="Mercedes-AMG">Mercedes-AMG</option>
+                            <option value="Ferrari">Ferrari</option>
+                            <option value="Ford">Ford Performance</option>
+                        </select>
+                    </div>
+
+                    <div class="toolbar-right">
+                        <span class="results-counter" id="results-counter">Exibindo <strong>6</strong> veículos</span>
+
+                        <select id="catalog-sort" class="toolbar-select" aria-label="Ordenar veículos">
+                            <option value="featured">Ordenar: Destaques</option>
+                            <option value="price-asc">Menor Preço</option>
+                            <option value="price-desc">Maior Preço</option>
+                            <option value="power-desc">Mais Potentes (CV)</option>
+                            <option value="km-asc">Menor Quilometragem</option>
+                            <option value="accel-asc">Mais Rápidos (0–100)</option>
+                        </select>
+
+                        <button class="btn-reset" id="reset-filters" title="Limpar todos os filtros">
+                            Limpar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grid Dinâmico do Catálogo -->
+                <div class="catalog-grid" id="catalog-grid">
+                    <!-- Preenchido dinamicamente pelo js/script.js -->
+                </div>
+
+                <!-- Estado Vazio -->
+                <div class="catalog-empty hidden" id="catalog-empty">
+                    <div class="catalog-empty__icon">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            <line x1="8" y1="11" x2="14" y2="11"></line>
+                        </svg>
+                    </div>
+                    <h3>Nenhum veículo encontrado</h3>
+                    <p>Não encontramos modelos com os filtros selecionados. Tente limpar os filtros ou falar com nossa equipe para encomenda personalizada.</p>
+                    <button class="btn btn--racing" id="empty-reset-btn">Ver Estoque Completo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais / Procedência -->
+        <section class="pillars section section--alt" id="diferenciais">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">GARANTIA APEX</span>
+                        <h2 class="section-title">DNA DE PISTA. <span>SEGURANÇA ABSOLUTA.</span></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Mais do que vender esportivos, entregamos transparência total, perícia técnica rigorosa e atendimento sob medida.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <article class="pillar-card">
+                        <div class="pillar-card__top">
+                            <span class="pillar-number">01</span>
+                            <div class="pillar-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    <polyline points="9 12 11 14 15 10"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>Laudo Cautelar 100%</h3>
+                        <p>Todos os veículos passam por vistoria estrutural, pintura original aferida por micrômetro e histórico completo sem leilão ou sinistro.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-card__top">
+                            <span class="pillar-number">02</span>
+                            <div class="pillar-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 6v6l4 2"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>Revisão & Garantia</h3>
+                        <p>Manutenções rigorosamente em dia na rede autorizada, scanner de telemetria aprovado e garantia estendida de motor e câmbio.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-card__top">
+                            <span class="pillar-number">03</span>
+                            <div class="pillar-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="1" y="3" width="15" height="13"></rect>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>Entrega em Todo Brasil</h3>
+                        <p>Transporte exclusivo em caminhão cegonha baú fechado com seguro total porta a porta e acompanhamento em tempo real.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-card__top">
+                            <span class="pillar-number">04</span>
+                            <div class="pillar-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="17 1 21 5 17 9"></polyline>
+                                    <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                                    <polyline points="7 23 3 19 7 15"></polyline>
+                                    <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>Troca & Blindagem VIP</h3>
+                        <p>Avaliamos seu seminovo premium na troca com agilidade e oferecemos consultoria completa para blindagem certificada nível III-A.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulador de Financiamento -->
+        <section class="simulator section" id="simulador">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">CONDIÇÕES EXCLUSIVAS</span>
+                        <h2 class="section-title">SIMULADOR DE <span>FINANCIAMENTO</span></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Taxas diferenciadas junto aos principais bancos premium. Simule sua entrada e prazo em segundos.
+                    </p>
+                </div>
+
+                <div class="sim-wrapper">
+                    <div class="sim-controls">
+                        <div class="sim-group">
+                            <label for="sim-vehicle-select">Escolha um veículo do estoque</label>
+                            <select id="sim-vehicle-select" class="sim-input">
+                                <!-- Populado pelo JS -->
+                            </select>
+                        </div>
+
+                        <div class="sim-group">
+                            <div class="sim-label-row">
+                                <label for="sim-downpayment">Valor de Entrada</label>
+                                <span class="sim-highlight" id="sim-downpayment-label">30% • R$ 387.000</span>
+                            </div>
+                            <input type="range" id="sim-downpayment" min="20" max="70" step="5" value="30" class="sim-slider">
+                            <div class="sim-range-ticks">
+                                <span>20%</span>
+                                <span>35%</span>
+                                <span>50%</span>
+                                <span>70%</span>
+                            </div>
+                        </div>
+
+                        <div class="sim-group">
+                            <label>Prazo de Pagamento</label>
+                            <div class="sim-months" id="sim-months">
+                                <button type="button" class="month-btn" data-months="12">12x</button>
+                                <button type="button" class="month-btn" data-months="24">24x</button>
+                                <button type="button" class="month-btn active" data-months="36">36x</button>
+                                <button type="button" class="month-btn" data-months="48">48x</button>
+                                <button type="button" class="month-btn" data-months="60">60x</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sim-result">
+                        <div class="sim-result__header">
+                            <span class="sim-car-tag" id="sim-car-name">Porsche 911 Carrera GTS</span>
+                            <span class="sim-rate-badge">Taxa estimada: 1,39% a.m.</span>
+                        </div>
+
+                        <div class="sim-monthly-box">
+                            <span class="sim-monthly-label">PARCELA ESTIMADA</span>
+                            <div class="sim-monthly-value" id="sim-monthly-value">R$ 32.140</div>
+                            <span class="sim-monthly-sub" id="sim-monthly-sub">em 36x fixas mensais</span>
+                        </div>
+
+                        <div class="sim-breakdown">
+                            <div class="sim-row">
+                                <span>Valor do Veículo</span>
+                                <strong id="sim-total-price">R$ 1.290.000</strong>
+                            </div>
+                            <div class="sim-row">
+                                <span>Entrada Selecionada</span>
+                                <strong id="sim-downpayment-val">R$ 387.000</strong>
+                            </div>
+                            <div class="sim-row">
+                                <span>Saldo Financiado</span>
+                                <strong id="sim-financed-val">R$ 903.000</strong>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn--racing btn--full" id="sim-whatsapp-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>Solicitar Aprovação no WhatsApp</span>
+                        </button>
+                        <p class="sim-disclaimer">*Valores ilustrativos sujeitos à análise de crédito e condições vigentes na data da contratação.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre o Showroom & Depoimentos -->
+        <section class="showroom section section--alt" id="sobre">
+            <div class="container">
+                <div class="showroom-grid">
+                    <div class="showroom-media">
+                        <div class="showroom-img-frame">
+                            <img src="images/porsche-911-gts.jpg" alt="Showroom Apex Motors com Porsche 911 Carrera GTS">
+                            <div class="showroom-floating-card">
+                                <span class="floating-kpi">12 ANOS</span>
+                                <span class="floating-desc">De referência no mercado de alta performance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="showroom-text">
+                        <span class="section-eyebrow">EXPERIÊNCIA PRIVATIVA</span>
+                        <h2 class="section-title">NOSSO <span>SHOWROOM</span></h2>
+                        <p>
+                            Localizada no coração da Avenida Europa, a <strong>Apex Motors</strong> nasceu da paixão por engenharia de precisão e design automotivo. Nosso espaço foi projetado como uma galeria privativa para entusiastas que exigem o máximo em procedência, discrição e agilidade.
+                        </p>
+                        <p>
+                            Seja para adquirir seu primeiro Porsche, trocar seu SUV esportivo ou encomendar uma configuração rara sob medida, nossa equipe de consultores especializados cuida de cada detalhe — da perícia ao emplacamento e entrega na sua garagem.
+                        </p>
+
+                        <ul class="showroom-checklist">
+                            <li>
+                                <span class="check-dot"></span>
+                                Lounge privativo para atendimento com hora marcada
+                            </li>
+                            <li>
+                                <span class="check-dot"></span>
+                                Equipe técnica com scanner oficial multimarcas
+                            </li>
+                            <li>
+                                <span class="check-dot"></span>
+                                Despachante, seguro premium e financiamento no local
+                            </li>
+                            <li>
+                                <span class="check-dot"></span>
+                                Curadoria de encomenda para unidades exclusivas
+                            </li>
+                        </ul>
+
+                        <a href="#contato" class="btn btn--racing">Agendar Visita ao Showroom</a>
+                    </div>
+                </div>
+
+                <!-- Depoimentos -->
+                <div class="testimonials-wrap">
+                    <div class="testimonials-header">
+                        <span class="section-eyebrow">QUEM ACELERA COM A GENTE</span>
+                        <h3 class="testimonials-title">AVALIAÇÕES DE <span>CLIENTES VIP</span></h3>
+                    </div>
+
+                    <div class="testimonials-grid">
+                        <article class="testimonial-card">
+                            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "Comprei minha 911 Carrera GTS sem sair de Curitiba. Me enviaram vídeo detalhado de medição de pintura, laudo completo e o carro chegou no caminhão fechado impecável. Nível surreal de transparência."
+                            </p>
+                            <div class="testimonial-author">
+                                <div>
+                                    <strong>Ricardo M. Vasconcelos</strong>
+                                    <span>Curitiba — PR</span>
+                                </div>
+                                <span class="bought-tag">Porsche 911 GTS</span>
+                            </div>
+                        </article>
+
+                        <article class="testimonial-card">
+                            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "Entreguei meu SUV seminovo na troca por uma BMW M4 Competition e fecharam tudo no mesmo dia. Avaliação justa, showroom fantástico e zero burocracia na transferência."
+                            </p>
+                            <div class="testimonial-author">
+                                <div>
+                                    <strong>Felipe Andrade</strong>
+                                    <span>São Paulo — SP</span>
+                                </div>
+                                <span class="bought-tag">BMW M4 Competition</span>
+                            </div>
+                        </article>
+
+                        <article class="testimonial-card">
+                            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "Atendimento impecável do começo ao fim. Já é o terceiro esportivo que compro na Apex Motors. A curadoria deles realmente seleciona apenas carros com histórico limpo."
+                            </p>
+                            <div class="testimonial-author">
+                                <div>
+                                    <strong>Eduardo P. Nogueira</strong>
+                                    <span>Campinas — SP</span>
+                                </div>
+                                <span class="bought-tag">Audi RS Q8</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato & Localização -->
+        <section class="contact section" id="contato">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">ATENDIMENTO EXCLUSIVO</span>
+                        <h2 class="section-title">AGENDE SEU <span>TEST-DRIVE</span></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Fale diretamente com um consultor especialista para agendar visita, enviar proposta ou avaliar seu veículo na troca.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Formulário -->
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <h3 class="contact-form__title">Envie sua Proposta ou Agendamento</h3>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="lead-name">Nome completo *</label>
+                                <input type="text" id="lead-name" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="lead-phone">WhatsApp / Telefone *</label>
+                                <input type="tel" id="lead-phone" placeholder="(11) 99999-9999" required>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="lead-vehicle">Veículo de interesse</label>
+                            <select id="lead-vehicle">
+                                <option value="Consultoria Geral">Consultoria Geral / Quero ver o estoque</option>
+                                <!-- Demais opções populadas pelo JS -->
+                                <option value="Vender ou Consignar meu Veículo">Vender ou Consignar meu Veículo</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="lead-message">Mensagem (opcional)</label>
+                            <textarea id="lead-message" rows="4" placeholder="Conte se deseja incluir veículo na troca, financiar ou agendar visita..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn--racing btn--full">
+                                <span>Solicitar Atendimento VIP</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Info & Mapa -->
+                    <div class="contact-sidebar">
+                        <div class="contact-cards">
+                            <div class="contact-info-card copyable" data-copy="(11) 99888-7700" title="Clique para copiar">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>WhatsApp & Vendas</h4>
+                                    <p>(11) 99888-7700</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card copyable" data-copy="vip@apexmotors.com.br" title="Clique para copiar">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>E-mail Comercial</h4>
+                                    <p>vip@apexmotors.com.br</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card copyable" data-copy="Av. Europa, 845 - Jardim Europa, São Paulo - SP" title="Clique para copiar">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Showroom Flagship</h4>
+                                    <p>Av. Europa, 845 — Jardim Europa, São Paulo - SP</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Horário de Funcionamento</h4>
+                                    <p>Seg a Sex: 9h às 19h • Sáb: 9h às 15h</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="map-frame">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0980322469036!2d-46.68203892389226!3d-23.564922461724267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5770f0f81397%3A0x6003c35629a594c7!2sAv.%20Europa%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                                width="100%"
+                                height="220"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Mapa do Showroom Apex Motors na Av. Europa">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#inicio" class="brand">
+                        <span class="brand__emblem" aria-hidden="true">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 32L18 8H26L12 32H4Z" fill="#E10600"/>
+                                <path d="M18 32L27 16H36L27 32H18Z" fill="#F8FAFC"/>
+                                <path d="M11 26H31L29 29H9L11 26Z" fill="#E10600"/>
+                            </svg>
+                        </span>
+                        <span class="brand__text">
+                            <strong>APEX<span>MOTORS</span></strong>
+                            <small>PERFORMANCE GARAGE</small>
+                        </span>
+                    </a>
+                    <p class="footer-desc">
+                        Especialistas em compra, venda e consignação de esportivos e veículos de alta performance em todo o território nacional.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#catalogo">Catálogo Completo</a></li>
+                        <li><a href="#diferenciais">Procedência & Garantia</a></li>
+                        <li><a href="#simulador">Simulador</a></li>
+                        <li><a href="#sobre">Showroom</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Categorias</h4>
+                    <ul class="footer-links">
+                        <li><a href="#catalogo" class="footer-cat-link" data-category="Superesportivos">Superesportivos</a></li>
+                        <li><a href="#catalogo" class="footer-cat-link" data-category="Coupés">Coupés</a></li>
+                        <li><a href="#catalogo" class="footer-cat-link" data-category="SUVs Esportivos">SUVs Esportivos</a></li>
+                        <li><a href="#catalogo" class="footer-cat-link" data-category="Sedãs Performance">Sedãs Performance</a></li>
+                        <li><a href="#catalogo" class="footer-cat-link" data-category="Conversíveis">Conversíveis</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Showroom</h4>
+                    <ul class="footer-links">
+                        <li>Av. Europa, 845 — Jardim Europa</li>
+                        <li>São Paulo — SP | CEP 01449-001</li>
+                        <li>(11) 99888-7700</li>
+                        <li>vip@apexmotors.com.br</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Apex Motors Performance Garage Ltda. Todos os direitos reservados.</p>
+                <p>CNPJ: 42.890.123/0001-88 • Imagens meramente ilustrativas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Barra Flutuante de Comparação -->
+    <div class="compare-bar hidden" id="compare-bar" role="region" aria-label="Comparador de veículos">
+        <div class="container compare-bar__inner">
+            <div class="compare-bar__info">
+                <span class="compare-bar__title">Comparar Esportivos (<span id="compare-count">0</span>/3)</span>
+                <div class="compare-bar__chips" id="compare-chips"></div>
+            </div>
+            <div class="compare-bar__actions">
+                <button class="btn-reset" id="compare-clear-btn">Limpar</button>
+                <button class="btn btn--racing btn--sm" id="compare-open-btn" disabled>Comparar Agora</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Ficha Técnica do Veículo -->
+    <div class="modal-backdrop hidden" id="vehicle-modal" role="dialog" aria-modal="true" aria-labelledby="modal-car-title">
+        <div class="modal-dialog modal-dialog--lg">
+            <button class="modal-close" id="vehicle-modal-close" aria-label="Fechar ficha técnica">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="vehicle-modal-content">
+                <!-- Conteúdo injetado dinamicamente pelo JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Comparador Lado a Lado -->
+    <div class="modal-backdrop hidden" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+        <div class="modal-dialog modal-dialog--xl">
+            <button class="modal-close" id="compare-modal-close" aria-label="Fechar comparador">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="compare-modal-content">
+                <!-- Conteúdo injetado dinamicamente pelo JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <button class="whatsapp-fab" onclick="openWhatsApp('Olá! Vim pelo catálogo esportivo da Apex Motors e gostaria de atendimento.')" aria-label="Falar no WhatsApp">
+        <span class="whatsapp-fab__pulse" aria-hidden="true"></span>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </button>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

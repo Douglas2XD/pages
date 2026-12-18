@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOX MOTORS — Revenda de Carros & Motos Seminovos</title>
+    <meta name="description" content="Catálogo esportivo e moderno de carros e motos seminovos revisados, com laudo cautelar 100% aprovado, financiamento facilitado e troca com troco.">
+
+    <!-- Google Fonts: Russo One / Racing Sans & Oxanium (Esportivo), Plus Jakarta Sans (Limpo e Profissional) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet exclusivo da Revenda de Carros & Motos -->
+    <link rel="stylesheet" href="css/revenda.css">
+</head>
+<body>
+
+    <!-- Barra Superior de Avisos / Contato Rápido -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__left">
+                <span><strong>VELOX SEMINOVOS</strong> • Carros & Motos com Laudo Cautelar 100% Aprovado</span>
+            </div>
+            <div class="topbar__right">
+                <a href="#troca">Avaliamos seu usado na troca</a>
+                <span class="topbar__sep">|</span>
+                <a href="tel:+5511987654321">(11) 98765-4321</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="site-header" id="site-header">
+        <div class="container header-wrap">
+            <a href="#topo" class="logo-mark" aria-label="Velox Motors Início">
+                <span class="logo-mark__icon" aria-hidden="true">
+                    <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="42" height="42" rx="8" fill="#FF4D00"/>
+                        <path d="M9 12L17.5 30H23.5L33 12H27L20.5 24.8L15 12H9Z" fill="#FFFFFF"/>
+                        <path d="M24 30H33L31 26H26L24 30Z" fill="#0D1117"/>
+                    </svg>
+                </span>
+                <span class="logo-mark__text">
+                    <strong>VELOX<span>MOTORS</span></strong>
+                    <small>CARROS & MOTOS</small>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+                <ul class="main-nav__list">
+                    <li><a href="#topo" class="nav-item active">Início</a></li>
+                    <li><a href="#estoque" class="nav-item" data-jump-type="carro">Carros</a></li>
+                    <li><a href="#estoque" class="nav-item" data-jump-type="moto">Motos</a></li>
+                    <li><a href="#simulador" class="nav-item">Financiamento</a></li>
+                    <li><a href="#troca" class="nav-item">Vender / Trocar</a></li>
+                    <li><a href="#contato" class="nav-item">Contato</a></li>
+                </ul>
+                <button type="button" class="nav-close-btn" id="nav-close-btn" aria-label="Fechar menu">&times;</button>
+            </nav>
+
+            <div class="header-controls">
+                <button type="button" class="fav-toggle-btn" id="header-fav-btn" title="Ver veículos salvos" aria-label="Ver veículos salvos">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span id="header-fav-count">0</span>
+                </button>
+                <button type="button" class="btn-sport btn-sport--primary btn-sport--sm" onclick="openDealerWhatsApp('Olá! Vim pelo catálogo da Velox Motors e quero ver opções de carros e motos.')">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span>Falar Agora</span>
+                </button>
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Esportivo Carros & Motos -->
+        <section class="hero-banner" id="topo">
+            <div class="hero-banner__media">
+                <img src="images/revenda/hero-carros-motos.jpg" alt="Carro e moto seminovos em showroom esportivo Velox Motors">
+                <div class="hero-banner__shade"></div>
+                <div class="hero-banner__stripe" aria-hidden="true"></div>
+            </div>
+
+            <div class="container hero-banner__content">
+                <div class="hero-copy">
+                    <div class="hero-pill">
+                        <span class="live-dot"></span>
+                        <span>ESTOQUE ATUALIZADO • CARROS & MOTOS PRONTA ENTREGA</span>
+                    </div>
+
+                    <h1 class="hero-headline">
+                        ACELERE PARA O SEU<br>
+                        PRÓXIMO <span>CARRO OU MOTO</span>
+                    </h1>
+
+                    <p class="hero-subtext">
+                        Seminovos selecionados para o seu dia a dia com pegada esportiva, revisão completa,
+                        garantia de até 1 ano e aprovação de crédito em minutos.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="#estoque" class="btn-sport btn-sport--primary btn-sport--lg" id="hero-btn-carros">
+                            <span>Ver Carros</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#estoque" class="btn-sport btn-sport--ghost btn-sport--lg" id="hero-btn-motos">
+                            <span>Ver Motos</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-trust-strip">
+                        <div class="trust-stat">
+                            <strong>+1.200</strong>
+                            <span>Veículos entregues</span>
+                        </div>
+                        <div class="trust-stat">
+                            <strong>100%</strong>
+                            <span>Cautelar aprovado</span>
+                        </div>
+                        <div class="trust-stat">
+                            <strong>Até 60x</strong>
+                            <span>Financiamento ágil</span>
+                        </div>
+                        <div class="trust-stat">
+                            <strong>1 Ano</strong>
+                            <span>Garantia de motor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buscador Rápido Carros & Motos -->
+            <div class="container hero-finder-wrap">
+                <form class="hero-finder" id="hero-finder-form" aria-label="Buscar carro ou moto">
+                    <div class="finder-switch" role="group" aria-label="Tipo de veículo">
+                        <button type="button" class="finder-switch__btn active" data-finder-type="all">Todos</button>
+                        <button type="button" class="finder-switch__btn" data-finder-type="carro">Carros</button>
+                        <button type="button" class="finder-switch__btn" data-finder-type="moto">Motos</button>
+                    </div>
+
+                    <div class="finder-input-group">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" id="hero-search-text" placeholder="Digite marca ou modelo (Ex: Civic, Onix, MT-03, Sahara...)">
+                    </div>
+
+                    <select id="hero-price-range" class="finder-select" aria-label="Faixa de preço">
+                        <option value="all">Qualquer preço</option>
+                        <option value="0-45000">Até R$ 45.000</option>
+                        <option value="45001-115000">R$ 45 mil a R$ 115 mil</option>
+                        <option value="115001-999999">Acima de R$ 115 mil</option>
+                    </select>
+
+                    <button type="submit" class="btn-sport btn-sport--primary finder-submit">
+                        Buscar Estoque
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Catálogo Principal (Carros & Motos) -->
+        <section class="catalog-section" id="estoque">
+            <div class="container">
+                <div class="sec-header">
+                    <div>
+                        <span class="sec-kicker">CATÁLOGO MULTIMARCAS</span>
+                        <h2 class="sec-title">ESTOQUE DE <span>CARROS & MOTOS</span></h2>
+                    </div>
+                    <p class="sec-desc">
+                        Veículos revisados, com documentação 100% em dia e prontos para sair rodando hoje mesmo.
+                    </p>
+                </div>
+
+                <!-- Seletor Principal: Todos / Carros / Motos -->
+                <div class="segment-bar">
+                    <div class="segment-pills" id="segment-pills" role="tablist" aria-label="Filtrar por tipo">
+                        <button type="button" class="seg-pill active" data-type="all" role="tab" aria-selected="true">
+                            Todos os Veículos <span class="pill-badge" data-type-count="all">8</span>
+                        </button>
+                        <button type="button" class="seg-pill" data-type="carro" role="tab" aria-selected="false">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 17h14M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 13l2-6h14l2 6v4H3v-4z"></path>
+                            </svg>
+                            Carros <span class="pill-badge" data-type-count="carro">4</span>
+                        </button>
+                        <button type="button" class="seg-pill" data-type="moto" role="tab" aria-selected="false">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="5.5" cy="17.5" r="3.5"></circle>
+                                <circle cx="18.5" cy="17.5" r="3.5"></circle>
+                                <path d="M15 6h3l2 5h-5l-3-3H8l-2 4"></path>
+                            </svg>
+                            Motos <span class="pill-badge" data-type-count="moto">4</span>
+                        </button>
+                    </div>
+
+                    <!-- Subcategorias -->
+                    <div class="subcat-pills" id="subcat-pills">
+                        <button type="button" class="sub-pill active" data-subcat="all">Todas</button>
+                        <button type="button" class="sub-pill" data-subcat="Hatch">Hatch</button>
+                        <button type="button" class="sub-pill" data-subcat="Sedã">Sedã</button>
+                        <button type="button" class="sub-pill" data-subcat="SUV">SUV</button>
+                        <button type="button" class="sub-pill" data-subcat="Naked">Naked</button>
+                        <button type="button" class="sub-pill" data-subcat="Trail">Trail</button>
+                        <button type="button" class="sub-pill" data-subcat="Scooter">Scooter</button>
+                    </div>
+                </div>
+
+                <!-- Filtros Secundários e Ordenação -->
+                <div class="filter-strip">
+                    <div class="filter-strip__group">
+                        <div class="input-icon-wrap">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" id="catalog-filter-search" placeholder="Filtrar modelo, ano, cor, marca...">
+                        </div>
+
+                        <select id="catalog-filter-brand" class="filter-select" aria-label="Marca">
+                            <option value="all">Todas as Marcas</option>
+                            <option value="Honda">Honda</option>
+                            <option value="Yamaha">Yamaha</option>
+                            <option value="Volkswagen">Volkswagen</option>
+                            <option value="Chevrolet">Chevrolet</option>
+                            <option value="Jeep">Jeep</option>
+                        </select>
+
+                        <select id="catalog-filter-price" class="filter-select" aria-label="Faixa de preço">
+                            <option value="all">Todas as Faixas</option>
+                            <option value="0-45000">Até R$ 45.000</option>
+                            <option value="45001-115000">R$ 45 mil a R$ 115 mil</option>
+                            <option value="115001-999999">Acima de R$ 115 mil</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-strip__group">
+                        <span class="count-label" id="catalog-count-label">Exibindo <strong>8</strong> veículos</span>
+
+                        <select id="catalog-filter-sort" class="filter-select" aria-label="Ordenação">
+                            <option value="featured">Mais Procurados</option>
+                            <option value="price-asc">Menor Preço</option>
+                            <option value="price-desc">Maior Preço</option>
+                            <option value="km-asc">Menor KM</option>
+                            <option value="year-desc">Mais Novos</option>
+                        </select>
+
+                        <button type="button" class="clear-btn" id="clear-all-filters">Limpar</button>
+                    </div>
+                </div>
+
+                <!-- Grade de Veículos -->
+                <div class="vehicles-grid" id="vehicles-grid">
+                    <!-- Renderizado via js/revenda.js -->
+                </div>
+
+                <!-- Estado Vazio -->
+                <div class="empty-box hidden" id="empty-box">
+                    <h3>Nenhum veículo encontrado com esses filtros</h3>
+                    <p>Tente limpar os filtros ou fale com nossa equipe — recebemos carros e motos novos toda semana.</p>
+                    <button type="button" class="btn-sport btn-sport--primary" id="empty-clear-btn">Mostrar Todo o Estoque</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais Esportivos -->
+        <section class="benefits-section">
+            <div class="container">
+                <div class="sec-header sec-header--dark">
+                    <div>
+                        <span class="sec-kicker">POR QUE COMPRAR NA VELOX</span>
+                        <h2 class="sec-title sec-title--light">COMPRA RÁPIDA. <span>ZERO DOR DE CABEÇA.</span></h2>
+                    </div>
+                    <p class="sec-desc sec-desc--light">
+                        Estrutura completa para você sair de carro ou moto revisado no mesmo dia, com transparência do início ao fim.
+                    </p>
+                </div>
+
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <polyline points="9 12 11 14 15 10"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Laudo Cautelar 100%</h3>
+                        <p>Todos os carros e motos possuem perícia completa com garantia de procedência, quilometragem real e sem passagem por leilão.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                                <line x1="2" y1="10" x2="22" y2="10"></line>
+                            </svg>
+                        </div>
+                        <h3>Crédito na Hora</h3>
+                        <p>Parceria com mais de 10 bancos para aprovar seu financiamento com entrada facilitada ou parcelamento no cartão de crédito.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="17 1 21 5 17 9"></polyline>
+                                <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                                <polyline points="7 23 3 19 7 15"></polyline>
+                                <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                            </svg>
+                        </div>
+                        <h3>Troca com Troco</h3>
+                        <p>Aceitamos seu carro ou moto usada como parte do pagamento — inclusive financiada — com avaliação justa em até 15 minutos.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Garantia & Revisão</h3>
+                        <p>Oficina própria para revisão de freios, fluidos, pneus e elétrica antes da entrega, com garantia de motor e câmbio.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulador de Financiamento (Carros & Motos) -->
+        <section class="finance-section" id="simulador">
+            <div class="container">
+                <div class="sec-header">
+                    <div>
+                        <span class="sec-kicker">FINANCIAMENTO FACILITADO</span>
+                        <h2 class="sec-title">SIMULE SUAS <span>PARCELAS</span></h2>
+                    </div>
+                    <p class="sec-desc">
+                        Escolha qualquer carro ou moto do estoque, ajuste sua entrada ou valor de troca e veja na hora a estimativa mensal.
+                    </p>
+                </div>
+
+                <div class="finance-card">
+                    <div class="finance-inputs">
+                        <div class="f-group">
+                            <label for="fin-vehicle">Selecione o Carro ou Moto</label>
+                            <select id="fin-vehicle" class="f-control"></select>
+                        </div>
+
+                        <div class="f-group">
+                            <div class="f-label-top">
+                                <label for="fin-down-range">Entrada / Valor do seu Usado na Troca</label>
+                                <strong id="fin-down-display">20% • R$ 30.980</strong>
+                            </div>
+                            <input type="range" id="fin-down-range" min="10" max="70" step="5" value="20" class="f-slider">
+                            <div class="f-ticks">
+                                <span>10%</span>
+                                <span>30%</span>
+                                <span>50%</span>
+                                <span>70%</span>
+                            </div>
+                        </div>
+
+                        <div class="f-group">
+                            <label>Número de Parcelas</label>
+                            <div class="f-terms" id="fin-terms">
+                                <button type="button" class="term-btn" data-term="12">12x</button>
+                                <button type="button" class="term-btn" data-term="24">24x</button>
+                                <button type="button" class="term-btn" data-term="36">36x</button>
+                                <button type="button" class="term-btn active" data-term="48">48x</button>
+                                <button type="button" class="term-btn" data-term="60">60x</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="finance-summary">
+                        <div class="fin-head">
+                            <span class="fin-type-tag" id="fin-type-tag">CARRO</span>
+                            <h3 id="fin-car-title">Honda Civic Touring 1.5 Turbo</h3>
+                        </div>
+
+                        <div class="fin-price-box">
+                            <small>PARCELA ESTIMADA</small>
+                            <div class="fin-monthly" id="fin-monthly-val">R$ 3.745</div>
+                            <span id="fin-monthly-note">em 48x fixas • taxa ref. 1,59% a.m.</span>
+                        </div>
+
+                        <div class="fin-lines">
+                            <div><span>Preço do veículo</span><strong id="fin-sum-price">R$ 154.900</strong></div>
+                            <div><span>Entrada / Troca</span><strong id="fin-sum-down">R$ 30.980</strong></div>
+                            <div><span>Valor a financiar</span><strong id="fin-sum-financed">R$ 123.920</strong></div>
+                        </div>
+
+                        <button type="button" class="btn-sport btn-sport--whatsapp btn-sport--full" id="fin-send-wa">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>Consultar Aprovação no WhatsApp</span>
+                        </button>
+                        <p class="fin-note">*Simulação ilustrativa sujeita à aprovação cadastral e banco escolhido.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avalie seu Usado na Troca -->
+        <section class="tradein-section" id="troca">
+            <div class="container">
+                <div class="tradein-box">
+                    <div class="tradein-copy">
+                        <span class="sec-kicker">TROCA COM TROCO OU VENDA DIRETA</span>
+                        <h2 class="sec-title sec-title--light">QUER DAR SEU CARRO OU MOTO <span>NA TROCA?</span></h2>
+                        <p>
+                            Envie os dados básicos do seu veículo atual e receba uma pré-avaliação rápida direto no WhatsApp.
+                            Compramos à vista ou usamos como entrada para você sair de veículo novo hoje.
+                        </p>
+                        <ul class="tradein-points">
+                            <li>Pagamento via PIX na hora na venda direta</li>
+                            <li>Quitamos financiamento em aberto no seu usado</li>
+                            <li>Aceitamos moto na troca por carro (e vice-versa)</li>
+                        </ul>
+                    </div>
+
+                    <form class="tradein-form" id="tradein-form">
+                        <h3>Solicite sua Pré-Avaliação</h3>
+                        <div class="tradein-row">
+                            <div class="t-field">
+                                <label for="trade-type">Tipo *</label>
+                                <select id="trade-type">
+                                    <option value="Carro">Carro</option>
+                                    <option value="Moto">Moto</option>
+                                </select>
+                            </div>
+                            <div class="t-field">
+                                <label for="trade-year">Ano *</label>
+                                <input type="text" id="trade-year" placeholder="Ex: 2021" required>
+                            </div>
+                        </div>
+
+                        <div class="t-field">
+                            <label for="trade-model">Marca e Modelo *</label>
+                            <input type="text" id="trade-model" placeholder="Ex: Honda CG 160 Titan ou Hyundai HB20" required>
+                        </div>
+
+                        <div class="tradein-row">
+                            <div class="t-field">
+                                <label for="trade-km">Quilometragem</label>
+                                <input type="text" id="trade-km" placeholder="Ex: 42.000 km">
+                            </div>
+                            <div class="t-field">
+                                <label for="trade-phone">Seu WhatsApp *</label>
+                                <input type="tel" id="trade-phone" placeholder="(11) 99999-9999" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-sport btn-sport--primary btn-sport--full">
+                            Receber Avaliação no WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos de Clientes -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="sec-header">
+                    <div>
+                        <span class="sec-kicker">CLIENTES SATISFEITOS</span>
+                        <h2 class="sec-title">QUEM COMPROU <span>RECOMENDA</span></h2>
+                    </div>
+                    <p class="sec-desc">Nota 4,9 no Google com centenas de carros e motos entregues com transparência.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Dei minha moto antiga de entrada e saí de Yamaha MT-03 no mesmo dia. Moto muito nova, revisada e financiamento aprovado em 20 minutos."</p>
+                        <div class="review-footer">
+                            <div>
+                                <strong>Lucas Ferreira</strong>
+                                <span>Guarulhos — SP</span>
+                            </div>
+                            <span class="review-tag">Yamaha MT-03</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Peguei um Polo Highline TSI com laudo cautelar completo na mão. Atendimento super transparente, sem empurrar taxa escondida."</p>
+                        <div class="review-footer">
+                            <div>
+                                <strong>Mariana Costa</strong>
+                                <span>Santo André — SP</span>
+                            </div>
+                            <span class="review-tag">VW Polo TSI</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Comprei a NMAX 160 para ir trabalhar e economizar no trânsito. Veio com IPVA pago, capacete de brinde e transferência super rápida."</p>
+                        <div class="review-footer">
+                            <div>
+                                <strong>Rafael Oliveira</strong>
+                                <span>São Paulo — SP</span>
+                            </div>
+                            <span class="review-tag">Yamaha NMAX 160</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato & Localização -->
+        <section class="contact-section" id="contato">
+            <div class="container">
+                <div class="sec-header">
+                    <div>
+                        <span class="sec-kicker">VISITE NOSSA LOJA</span>
+                        <h2 class="sec-title">FALE COM A <span>VELOX MOTORS</span></h2>
+                    </div>
+                    <p class="sec-desc">Agende seu test-drive ou venha conhecer nosso pátio de carros e motos pessoalmente.</p>
+                </div>
+
+                <div class="contact-layout">
+                    <form class="contact-card-form" id="dealer-contact-form">
+                        <h3>Agende uma Visita ou Test-Drive</h3>
+                        <div class="tradein-row">
+                            <div class="t-field">
+                                <label for="c-name">Nome completo *</label>
+                                <input type="text" id="c-name" placeholder="Seu nome" required>
+                            </div>
+                            <div class="t-field">
+                                <label for="c-phone">WhatsApp *</label>
+                                <input type="tel" id="c-phone" placeholder="(11) 99999-9999" required>
+                            </div>
+                        </div>
+
+                        <div class="t-field">
+                            <label for="c-interest">Veículo de interesse</label>
+                            <select id="c-interest">
+                                <option value="Quero conhecer o estoque de Carros e Motos">Quero conhecer o estoque de Carros e Motos</option>
+                            </select>
+                        </div>
+
+                        <div class="t-field">
+                            <label for="c-msg">Mensagem</label>
+                            <textarea id="c-msg" rows="3" placeholder="Ex: Quero agendar visita no sábado de manhã..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-sport btn-sport--primary btn-sport--full">
+                            Enviar Mensagem no WhatsApp
+                        </button>
+                    </form>
+
+                    <div class="contact-right-col">
+                        <div class="info-tiles">
+                            <div class="info-tile copy-tile" data-copy="(11) 98765-4321" title="Clique para copiar">
+                                <span class="tile-badge">WHATSAPP</span>
+                                <strong>(11) 98765-4321</strong>
+                            </div>
+                            <div class="info-tile copy-tile" data-copy="contato@veloxmotors.com.br" title="Clique para copiar">
+                                <span class="tile-badge">E-MAIL</span>
+                                <strong>contato@veloxmotors.com.br</strong>
+                            </div>
+                            <div class="info-tile copy-tile" data-copy="Av. dos Bandeirantes, 2450 - Moema, São Paulo - SP" title="Clique para copiar">
+                                <span class="tile-badge">ENDEREÇO</span>
+                                <strong>Av. dos Bandeirantes, 2450 — Moema, SP</strong>
+                            </div>
+                            <div class="info-tile">
+                                <span class="tile-badge">HORÁRIO</span>
+                                <strong>Seg a Sex: 8h30 às 19h • Sáb: 9h às 16h</strong>
+                            </div>
+                        </div>
+
+                        <div class="dealer-map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.6615!2d-46.6647!3d-23.6165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5a0a2d000001%3A0x1!2sAv.%20dos%20Bandeirantes%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                                width="100%"
+                                height="215"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Mapa Velox Motors Carros e Motos">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div>
+                    <a href="#topo" class="logo-mark">
+                        <span class="logo-mark__icon" aria-hidden="true">
+                            <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="42" height="42" rx="8" fill="#FF4D00"/>
+                                <path d="M9 12L17.5 30H23.5L33 12H27L20.5 24.8L15 12H9Z" fill="#FFFFFF"/>
+                                <path d="M24 30H33L31 26H26L24 30Z" fill="#0D1117"/>
+                            </svg>
+                        </span>
+                        <span class="logo-mark__text">
+                            <strong>VELOX<span>MOTORS</span></strong>
+                            <small>CARROS & MOTOS</small>
+                        </span>
+                    </a>
+                    <p class="footer-about">
+                        Revenda multimarcas especializada em carros seminovos e motos de procedência garantida, revisão completa e financiamento rápido.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Catálogo</h4>
+                    <ul>
+                        <li><a href="#estoque" data-jump-type="carro">Carros Seminovos</a></li>
+                        <li><a href="#estoque" data-jump-type="moto">Motos Seminovas</a></li>
+                        <li><a href="#simulador">Simulador de Parcelas</a></li>
+                        <li><a href="#troca">Avalie seu Usado</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li>Av. dos Bandeirantes, 2450 — SP</li>
+                        <li>(11) 98765-4321</li>
+                        <li>contato@veloxmotors.com.br</li>
+                        <li>Seg a Sáb • Pronta Entrega</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <p>© 2026 Velox Motors Comércio de Carros e Motos Ltda. Todos os direitos reservados.</p>
+                <p>CNPJ: 38.412.659/0001-40</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Detalhes do Veículo -->
+    <div class="v-modal-backdrop hidden" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+        <div class="v-modal">
+            <button type="button" class="v-modal__close" id="detail-modal-close" aria-label="Fechar detalhes">&times;</button>
+            <div class="v-modal__body" id="detail-modal-body">
+                <!-- Preenchido via js/revenda.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Flutuante -->
+    <button type="button" class="wa-float" onclick="openDealerWhatsApp('Olá! Vim pelo site da Velox Motors e quero informações sobre carros e motos.')" aria-label="Chamar no WhatsApp">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </button>
+
+    <!-- Notificações Toast -->
+    <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+    <script src="js/revenda.js"></script>
+</body>
+</html>

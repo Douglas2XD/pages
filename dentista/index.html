@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Camila Ferraz — Odontologia Estética & Clínica</title>
+    <meta name="description" content="Consultório odontológico da Dra. Camila Ferraz (CRO-SP 118.420). Clareamento, lentes em resina e porcelana, alinhadores invisíveis, implantes e prevenção com atendimento humano.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Simples e Fixo -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#inicio" class="brand" aria-label="Dra. Camila Ferraz Início">
+                <span class="brand__icon" aria-hidden="true">
+                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="10" fill="#0F4C5C"/>
+                        <path d="M12.5 11.5C10.2 11.5 9 13.6 9.3 16.4C9.7 20 11.6 25.5 13.8 25.5C15.1 25.5 15.8 21.8 18 21.8C20.2 21.8 20.9 25.5 22.2 25.5C24.4 25.5 26.3 20 26.7 16.4C27 13.6 25.8 11.5 23.5 11.5C21.5 11.5 20 12.6 18 12.6C16 12.6 14.5 11.5 12.5 11.5Z" stroke="#5EEAD4" stroke-width="1.9" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="brand__text">
+                    <strong>Dra. Camila Ferraz</strong>
+                    <small>Odontologia • CRO-SP 118.420</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+                <ul class="nav__list">
+                    <li><a href="#tratamentos" class="nav__link">Tratamentos</a></li>
+                    <li><a href="#trabalhos" class="nav__link">Trabalhos</a></li>
+                    <li><a href="#profissional" class="nav__link">A Profissional</a></li>
+                    <li><a href="#clinica" class="nav__link">A Clínica</a></li>
+                    <li><a href="#localizacao" class="nav__link">Localização</a></li>
+                </ul>
+                <button type="button" class="nav__close" id="nav-close" aria-label="Fechar menu">&times;</button>
+            </nav>
+
+            <div class="header__actions">
+                <button type="button" class="btn btn--whatsapp btn--sm" onclick="openClinicWhatsApp('Olá! Gostaria de agendar uma avaliação com a Dra. Camila Ferraz.')">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span>Agendar Consulta</span>
+                </button>
+                <button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Limpo e Acolhedor -->
+        <section class="hero" id="inicio">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="pill-tag">Odontologia Estética & Clínica Geral • Vila Mariana, SP</span>
+
+                    <h1 class="hero__title">
+                        Cuidado odontológico <span>leve, humano</span> e com resultado natural.
+                    </h1>
+
+                    <p class="hero__desc">
+                        Atendimento sem pressa, diagnóstico digital e tratamentos completos para saúde e estética do seu sorriso em um ambiente calmo e acolhedor.
+                    </p>
+
+                    <div class="hero__buttons">
+                        <button type="button" class="btn btn--whatsapp btn--lg" onclick="openClinicWhatsApp('Olá! Gostaria de agendar uma consulta de avaliação com a Dra. Camila Ferraz.')">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>Agendar pelo WhatsApp</span>
+                        </button>
+                        <a href="#tratamentos" class="btn btn--outline btn--lg">
+                            Ver O Que Oferecemos
+                        </a>
+                    </div>
+
+                    <!-- Informações Rápidas de Contato -->
+                    <div class="hero__quick-info">
+                        <div class="quick-chip">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>Seg a Sex: 8h30 às 19h • Sáb: 8h30 às 13h</span>
+                        </div>
+                        <div class="quick-chip">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Rua Domingos de Morais, 1480 — Vila Mariana</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <div class="portrait-card">
+                        <img src="images/dra-camila.jpg" alt="Dra. Camila Ferraz, cirurgiã-dentista em seu consultório">
+                        <div class="portrait-badge">
+                            <strong>+10 anos de experiência</strong>
+                            <span>CRO-SP 118.420 • Especialista USP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Que Oferecemos (Tratamentos fáceis de ver) -->
+        <section class="section" id="tratamentos">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">O QUE OFERECEMOS</span>
+                    <h2 class="section-title">Tratamentos completos para o seu sorriso</h2>
+                    <p class="section-sub">
+                        Veja de forma simples cada procedimento realizado no consultório e clique para tirar dúvidas ou agendar sua avaliação.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7L12 3z"></path>
+                            </svg>
+                        </div>
+                        <h3>Clareamento Dental</h3>
+                        <p>Protocolo a laser no consultório ou supervisionado em casa, devolvendo o brilho natural com mínimo desconforto e controle de sensibilidade.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Gostaria de saber mais e agendar avaliação para Clareamento Dental.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <path d="M4 12a8 8 0 0 1 16 0"></path>
+                                <path d="M7 15c1.5 2 3.3 3 5 3s3.5-1 5-3"></path>
+                            </svg>
+                        </div>
+                        <h3>Lentes & Facetas Estéticas</h3>
+                        <p>Lentes em porcelana e facetas em resina composta planejadas digitalmente para harmonizar forma, cor e proporção com naturalidade.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Tenho interesse em avaliação para Lentes ou Facetas Estéticas.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <rect x="4" y="7" width="16" height="10" rx="5"></rect>
+                                <line x1="9" y1="7" x2="9" y2="17"></line>
+                                <line x1="15" y1="7" x2="15" y2="17"></line>
+                            </svg>
+                        </div>
+                        <h3>Alinhadores Invisíveis</h3>
+                        <p>Alinhamento dental discreto, removível e confortável usando escaneamento 3D — sem brackets metálicos e com previsão de resultado.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Gostaria de agendar uma avaliação para Alinhadores Invisíveis.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <polyline points="9 12 11 14 15 10"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Limpeza & Prevenção</h3>
+                        <p>Profilaxia completa com ultrassom e jato de bicarbonato, check-up preventivo e orientação personalizada para manter gengivas saudáveis.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Quero agendar uma consulta de Limpeza e Check-up preventivo.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <circle cx="12" cy="8" r="4"></circle>
+                                <path d="M9 12v8l3-2 3 2v-8"></path>
+                            </svg>
+                        </div>
+                        <h3>Implantes & Próteses</h3>
+                        <p>Reabilitação oral segura para reposição de um ou mais dentes com materiais biocompatíveis, devolvendo mastigação firme e confiança.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Gostaria de agendar avaliação para Implantes ou Próteses.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </div>
+                        <h3>Restaurações & Placa Bruxismo</h3>
+                        <p>Restaurações estéticas da cor exata do dente e confecção de placas miorrelaxantes sob medida para alívio de bruxismo e dores na ATM.</p>
+                        <button type="button" class="card-link" onclick="openClinicWhatsApp('Olá! Quero agendar avaliação para Restauração ou Placa de Bruxismo.')">
+                            Agendar avaliação →
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trabalhos & Diferenciais Clínicos -->
+        <section class="section section--tinted" id="trabalhos">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">NOSSOS TRABALHOS</span>
+                    <h2 class="section-title">Como transformamos sorrisos no dia a dia</h2>
+                    <p class="section-sub">
+                        Cada plano de tratamento é individual, priorizando a saúde bucal e resultados naturais que combinam com o seu rosto.
+                    </p>
+                </div>
+
+                <div class="works-grid">
+                    <article class="work-card">
+                        <div class="work-card__img">
+                            <img src="images/trabalho-sorriso.jpg" alt="Sorriso natural após clareamento e estética dental">
+                            <span class="work-tag">Estética Natural</span>
+                        </div>
+                        <div class="work-card__body">
+                            <h3>Harmonização & Clareamento</h3>
+                            <p>Correção sutil de bordas, fechamento de pequenos espaços e clareamento personalizado preservando a estrutura original dos dentes.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card__img">
+                            <img src="images/trabalho-alinhador.jpg" alt="Alinhadores transparentes e planejamento digital 3D">
+                            <span class="work-tag">Tecnologia 3D</span>
+                        </div>
+                        <div class="work-card__body">
+                            <h3>Ortodontia com Alinhadores</h3>
+                            <p>Escaneamento intraoral em minutos, sem massinha desconfortável, permitindo visualizar a simulação do seu novo sorriso antes de começar.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card__img">
+                            <img src="images/clinica-consultorio.jpg" alt="Consultório odontológico moderno equipado">
+                            <span class="work-tag">Reabilitação Oral</span>
+                        </div>
+                        <div class="work-card__body">
+                            <h3>Check-up & Reabilitação</h3>
+                            <p>Acompanhamento completo de prevenção, troca de restaurações antigas e implantes realizados com precisão e máximo conforto.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- A Profissional -->
+        <section class="section" id="profissional">
+            <div class="container about-grid">
+                <div class="about-photo">
+                    <img src="images/dra-camila.jpg" alt="Dra. Camila Ferraz, Cirurgiã-Dentista">
+                </div>
+
+                <div class="about-text">
+                    <span class="eyebrow">A PROFISSIONAL</span>
+                    <h2 class="section-title">Prazer, sou a Dra. Camila Ferraz</h2>
+                    <p>
+                        Acredito que ir ao dentista pode — e deve — ser uma experiência tranquila. Por isso, reservo tempo exclusivo para ouvir cada paciente, explicar cada etapa com clareza e planejar tratamentos honestos, sem procedimentos desnecessários.
+                    </p>
+                    <p>
+                        Com mais de 10 anos de prática clínica, uno a base científica da minha formação em Dentística e Prótese à tecnologia digital para entregas duradouras e esteticamente naturais.
+                    </p>
+
+                    <ul class="credentials-list">
+                        <li>
+                            <strong>Graduação em Odontologia — USP</strong>
+                            <span>Universidade de São Paulo</span>
+                        </li>
+                        <li>
+                            <strong>Especialista em Dentística Estética & Prótese</strong>
+                            <span>Foco em lentes, facetas e reabilitação oral</span>
+                        </li>
+                        <li>
+                            <strong>Credenciada em Alinhadores Digitais 3D</strong>
+                            <span>Planejamento computadorizado do sorriso</span>
+                        </li>
+                    </ul>
+
+                    <button type="button" class="btn btn--primary" onclick="openClinicWhatsApp('Olá Dra. Camila! Gostaria de agendar minha primeira consulta de avaliação.')">
+                        Conversar com a Equipe no WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- A Clínica -->
+        <section class="section section--tinted" id="clinica">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">NOSSO ESPAÇO</span>
+                    <h2 class="section-title">Conheça a Clínica</h2>
+                    <p class="section-sub">
+                        Um consultório iluminado, calmo e moderno pensado para o seu conforto desde a recepção até o atendimento.
+                    </p>
+                </div>
+
+                <div class="clinic-gallery">
+                    <figure class="clinic-photo">
+                        <img src="images/clinica-recepcao.jpg" alt="Recepção acolhedora da clínica odontológica">
+                        <figcaption>Recepção aconchegante com café, chá e atendimento pontual</figcaption>
+                    </figure>
+                    <figure class="clinic-photo">
+                        <img src="images/clinica-consultorio.jpg" alt="Sala de atendimento odontológico equipada">
+                        <figcaption>Sala clínica ampla, iluminação natural e equipamentos digitais</figcaption>
+                    </figure>
+                </div>
+
+                <div class="clinic-perks">
+                    <div class="c-perk">
+                        <strong>Scanner Intraoral 3D</strong>
+                        <span>Moldagem digital rápida e sem desconforto</span>
+                    </div>
+                    <div class="c-perk">
+                        <strong>Esterilização Hospitalar</strong>
+                        <span>Rigor total em biossegurança em cada atendimento</span>
+                    </div>
+                    <div class="c-perk">
+                        <strong>Horário Pontual</strong>
+                        <span>Agenda organizada para você não esperar na recepção</span>
+                    </div>
+                    <div class="c-perk">
+                        <strong>Fácil Acesso</strong>
+                        <span>Estacionamento no prédio e a 3 min do metrô</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização & Contato Rápido -->
+        <section class="section" id="localizacao">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">CONTATO RÁPIDO & LOCALIZAÇÃO</span>
+                    <h2 class="section-title">Fale com a gente ou venha nos visitar</h2>
+                    <p class="section-sub">
+                        Agendamento rápido pelo WhatsApp, telefone ou enviando seu contato abaixo.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Coluna Esquerda: Contato Direto + Mini Formulário -->
+                    <div class="contact-panel">
+                        <div class="direct-contacts">
+                            <button type="button" class="btn btn--whatsapp btn--lg btn--full" onclick="openClinicWhatsApp('Olá! Gostaria de agendar uma consulta na clínica da Dra. Camila Ferraz.')">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span>Agendar Agora pelo WhatsApp</span>
+                            </button>
+
+                            <div class="contact-links-grid">
+                                <a href="tel:+5511988223344" class="info-box">
+                                    <small>Telefone / WhatsApp</small>
+                                    <strong>(11) 98822-3344</strong>
+                                </a>
+                                <button type="button" class="info-box copyable" data-copy="contato@dracamilaferraz.com.br" title="Clique para copiar">
+                                    <small>E-mail (clique p/ copiar)</small>
+                                    <strong>contato@dracamilaferraz.com.br</strong>
+                                </button>
+                                <button type="button" class="info-box copyable" data-copy="Rua Domingos de Morais, 1480 - Conj. 42, Vila Mariana, São Paulo - SP" title="Clique para copiar">
+                                    <small>Endereço (clique p/ copiar)</small>
+                                    <strong>R. Domingos de Morais, 1480 — Conj. 42</strong>
+                                </button>
+                                <div class="info-box">
+                                    <small>Horário de Atendimento</small>
+                                    <strong>Seg–Sex 8h30–19h • Sáb 8h30–13h</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="quick-form" id="quick-contact-form">
+                            <h3>Prefere que a gente te chame?</h3>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="patient-name">Seu nome *</label>
+                                    <input type="text" id="patient-name" placeholder="Ex: Ana Paula" required>
+                                </div>
+                                <div class="field">
+                                    <label for="patient-phone">WhatsApp *</label>
+                                    <input type="tel" id="patient-phone" placeholder="(11) 99999-9999" required>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="patient-service">O que você precisa?</label>
+                                <select id="patient-service">
+                                    <option value="Avaliação Geral / Check-up">Avaliação Geral / Check-up</option>
+                                    <option value="Limpeza e Prevenção">Limpeza e Prevenção</option>
+                                    <option value="Clareamento Dental">Clareamento Dental</option>
+                                    <option value="Lentes / Facetas Estéticas">Lentes / Facetas Estéticas</option>
+                                    <option value="Alinhadores Invisíveis">Alinhadores Invisíveis</option>
+                                    <option value="Implantes ou Próteses">Implantes ou Próteses</option>
+                                    <option value="Dor de dente / Urgência">Dor de dente / Urgência</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full">
+                                Enviar e Chamar no WhatsApp
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Coluna Direita: Mapa & Como Chegar -->
+                    <div class="map-panel">
+                        <div class="map-embed">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.5165!2d-46.6388!3d-23.5892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5a2b2ed7f3a1%3A0xab35da2f5ca62674!2sVila%20Mariana%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                                width="100%"
+                                height="370"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Localização do Consultório Dra. Camila Ferraz">
+                            </iframe>
+                        </div>
+
+                        <div class="map-footer">
+                            <div>
+                                <strong>Vila Mariana — São Paulo, SP</strong>
+                                <p>Rua Domingos de Morais, 1480, Conj. 42 • A 3 minutos do Metrô Vila Mariana, com estacionamento no edifício.</p>
+                            </div>
+                            <a href="https://maps.google.com/?q=Rua+Domingos+de+Morais,+1480,+Vila+Mariana,+Sao+Paulo" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                                Abrir no Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Simples -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <strong>Dra. Camila Ferraz — Odontologia</strong>
+                <p>CRO-SP 118.420 • Rua Domingos de Morais, 1480, Conj. 42 — Vila Mariana, São Paulo/SP</p>
+            </div>
+            <p class="footer__copy">© 2026 Dra. Camila Ferraz. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <button type="button" class="wa-float" onclick="openClinicWhatsApp('Olá! Vim pelo site e gostaria de agendar uma avaliação com a Dra. Camila Ferraz.')" aria-label="Agendar pelo WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>Agendar</span>
+    </button>
+
+    <!-- Toast de Feedback -->
+    <div class="toast-box" id="toast-box" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
