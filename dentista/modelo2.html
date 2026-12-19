@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Helena Monteiro — Estúdio de Odontologia & Estética do Sorriso</title>
+    <meta name="description" content="Consultório boutique da Dra. Helena Monteiro (CRO-SP 132.890) nos Jardins. Facetas, clareamento sem sensibilidade, alinhadores transparentes e odontologia humanizada.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/modelo2.css">
+</head>
+<body>
+
+    <!-- Header Editorial Minimalista -->
+    <header class="site-header" id="site-header">
+        <div class="container header-bar">
+            <a href="#topo" class="brand-wordmark" aria-label="Dra. Helena Monteiro Início">
+                <span class="brand-monogram" aria-hidden="true">HM</span>
+                <span class="brand-meta">
+                    <strong>Dra. Helena Monteiro</strong>
+                    <small>Odontologia Estética • CRO-SP 132.890</small>
+                </span>
+            </a>
+
+            <nav class="site-nav" id="site-nav" aria-label="Navegação">
+                <ul class="site-nav__list">
+                    <li><a href="#especialidades" class="nav-link">Especialidades</a></li>
+                    <li><a href="#sobre" class="nav-link">A Profissional</a></li>
+                    <li><a href="#estudio" class="nav-link">O Estúdio</a></li>
+                    <li><a href="#duvidas" class="nav-link">Dúvidas</a></li>
+                    <li><a href="#contato" class="nav-link">Localização</a></li>
+                </ul>
+                <button type="button" class="nav-close" id="nav-close" aria-label="Fechar menu">&times;</button>
+            </nav>
+
+            <div class="header-cta-group">
+                <a href="tel:+5511974102200" class="phone-mini" title="Ligar para o consultório">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>(11) 97410-2200</span>
+                </a>
+                <button type="button" class="btn-boutique btn-boutique--bronze btn-boutique--sm" onclick="openHelenaWhatsApp('Olá! Gostaria de agendar uma consulta com a Dra. Helena Monteiro.')">
+                    Agendar
+                </button>
+                <button type="button" class="burger-btn" id="burger-btn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Boutique com Arco Editorial -->
+        <section class="hero" id="topo">
+            <div class="container hero__layout">
+                <div class="hero__portrait-col">
+                    <div class="arch-frame">
+                        <img src="images/modelo2/dra-helena.jpg" alt="Dra. Helena Monteiro em seu estúdio odontológico">
+                    </div>
+                    <div class="arch-caption">
+                        <span>Mestre em Estética Dental • UNICAMP</span>
+                        <strong>+12 anos cuidando de sorrisos</strong>
+                    </div>
+                </div>
+
+                <div class="hero__copy-col">
+                    <span class="kicker">ESTÚDIO ODONTOLÓGICO • JARDINS, SÃO PAULO</span>
+                    <h1 class="hero__title">
+                        Odontologia delicada para <em>sorrisos autênticos</em> e saudáveis.
+                    </h1>
+                    <p class="hero__lead">
+                        Um espaço reservado e acolhedor onde estética natural, saúde bucal e tecnologia caminham juntas — com atendimento exclusivo e tempo dedicado a você.
+                    </p>
+
+                    <div class="hero__actions">
+                        <button type="button" class="btn-boutique btn-boutique--wa btn-boutique--lg" onclick="openHelenaWhatsApp('Olá! Quero agendar uma primeira consulta com a Dra. Helena Monteiro.')">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>Agendar pelo WhatsApp</span>
+                        </button>
+                        <a href="#especialidades" class="btn-boutique btn-boutique--outline btn-boutique--lg">
+                            Conhecer Tratamentos
+                        </a>
+                    </div>
+
+                    <div class="hero__highlights">
+                        <div>
+                            <strong>Alameda Lorena, 920</strong>
+                            <span>Jardins • Estacionamento no local</span>
+                        </div>
+                        <div>
+                            <strong>Seg a Sex • 9h às 19h</strong>
+                            <span>Sábados sob agendamento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu de Especialidades & Trabalhos (Com Filtro Simples) -->
+        <section class="section section--cream" id="especialidades">
+            <div class="container">
+                <div class="sec-top">
+                    <div>
+                        <span class="kicker">ESPECIALIDADES & SERVIÇOS</span>
+                        <h2 class="sec-title">Tudo o que fazemos pelo seu sorriso</h2>
+                    </div>
+
+                    <div class="filter-tabs" role="tablist" aria-label="Filtrar tratamentos">
+                        <button type="button" class="f-tab active" data-filter="all" role="tab" aria-selected="true">Todos (6)</button>
+                        <button type="button" class="f-tab" data-filter="estetica" role="tab" aria-selected="false">Estética</button>
+                        <button type="button" class="f-tab" data-filter="saude" role="tab" aria-selected="false">Saúde & Implantes</button>
+                        <button type="button" class="f-tab" data-filter="ortodontia" role="tab" aria-selected="false">Alinhadores</button>
+                    </div>
+                </div>
+
+                <div class="menu-grid" id="treatments-list">
+                    <article class="treatment-row" data-cat="estetica">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Estética</span>
+                            <span class="t-time">Planejamento Digital</span>
+                        </div>
+                        <h3>Facetas em Resina & Lentes em Porcelana</h3>
+                        <p>Reconstrução delicada de forma, cor e simetria com mínimo ou nenhum desgaste dental, respeitando a naturalidade do seu rosto.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Gostaria de agendar avaliação para Facetas ou Lentes com a Dra. Helena.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+
+                    <article class="treatment-row" data-cat="estetica">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Estética</span>
+                            <span class="t-time">Protocolo Suave</span>
+                        </div>
+                        <h3>Clareamento Dental Sem Sensibilidade</h3>
+                        <p>Protocolo combinado ou em consultório com dessensibilizante prévio, deixando os dentes mais claros de forma uniforme e confortável.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Tenho interesse em Clareamento Dental com a Dra. Helena.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+
+                    <article class="treatment-row" data-cat="saude">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Prevenção</span>
+                            <span class="t-time">Check-up Completo</span>
+                        </div>
+                        <h3>Profilaxia SPA Dental & Prevenção</h3>
+                        <p>Limpeza profunda indolor com jato aquecido, remoção de tártaro e manchas, avaliação de gengivas e exame preventivo completo.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Gostaria de agendar uma Profilaxia / Limpeza com a Dra. Helena.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+
+                    <article class="treatment-row" data-cat="ortodontia">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Ortodontia</span>
+                            <span class="t-time">Escaneamento 3D</span>
+                        </div>
+                        <h3>Alinhadores Transparentes</h3>
+                        <p>Correção discreta do posicionamento dos dentes com placas removíveis feitas sob medida, facilitando a alimentação e a higiene diária.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Quero saber mais sobre Alinhadores Transparentes com a Dra. Helena.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+
+                    <article class="treatment-row" data-cat="estetica">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Estética</span>
+                            <span class="t-time">Harmonia do Sorriso</span>
+                        </div>
+                        <h3>Contorno Gengival & Plástica Periodontal</h3>
+                        <p>Ajuste delicado da linha da gengiva para equilibrar sorrisos gengivosos ou assimetrias, trazendo leveza e proporção imediata.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Tenho interesse em avaliação de Contorno Gengival com a Dra. Helena.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+
+                    <article class="treatment-row" data-cat="saude">
+                        <div class="treatment-row__head">
+                            <span class="t-cat">Reabilitação</span>
+                            <span class="t-time">Alta Precisão</span>
+                        </div>
+                        <h3>Implantes, Próteses & Placa de Bruxismo</h3>
+                        <p>Reabilitação funcional segura para reposição dentária e placas oclusais personalizadas para proteger os dentes contra apertamento.</p>
+                        <button type="button" class="t-link" onclick="openHelenaWhatsApp('Olá! Gostaria de agendar consulta para Implantes, Prótese ou Placa de Bruxismo.')">
+                            Agendar avaliação deste trabalho →
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- A Profissional & O Estúdio (Bento Editorial) -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="bio-split">
+                    <div class="bio-copy">
+                        <span class="kicker">SOBRE A PROFISSIONAL</span>
+                        <h2 class="sec-title">Cuidado próximo, estética sutil e transparência.</h2>
+                        <p>
+                            Sou <strong>Dra. Helena Monteiro</strong>, cirurgiã-dentista formada pela UNICAMP e Mestre em Prótese e Dentística Estética. Criei este estúdio com um propósito simples: transformar a consulta odontológica em um momento tranquilo, sem pressa e com resultados verdadeiramente naturais.
+                        </p>
+                        <p>
+                            Antes de qualquer procedimento, fazemos uma conversa detalhada e registros fotográficos para que você entenda todas as possibilidades e participe da construção do seu sorriso.
+                        </p>
+
+                        <div class="bio-stats">
+                            <div>
+                                <strong>UNICAMP</strong>
+                                <span>Graduação & Mestrado</span>
+                            </div>
+                            <div>
+                                <strong>+12 anos</strong>
+                                <span>Prática clínica e estética</span>
+                            </div>
+                            <div>
+                                <strong>100% Digital</strong>
+                                <span>Scanner & foto clínica</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Galeria do Estúdio & Trabalho -->
+                    <div class="studio-bento" id="estudio">
+                        <figure class="bento-main">
+                            <img src="images/modelo2/estudio-consultorio.jpg" alt="Sala de atendimento boutique da Dra. Helena Monteiro">
+                            <figcaption>Consultório privativo com iluminação natural</figcaption>
+                        </figure>
+                        <figure class="bento-sub">
+                            <img src="images/modelo2/estudio-lounge.jpg" alt="Recepção aconchegante em estilo spa odontológico">
+                            <figcaption>Lounge de espera acolhedor</figcaption>
+                        </figure>
+                        <figure class="bento-sub">
+                            <img src="images/modelo2/resultado-sorriso.jpg" alt="Resultado de estética natural do sorriso">
+                            <figcaption>Estética com aspecto natural</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dúvidas Frequentes (Simples e Rápidas) -->
+        <section class="section section--cream" id="duvidas">
+            <div class="container faq-wrap">
+                <div class="faq-intro">
+                    <span class="kicker">DÚVIDAS FREQUENTES</span>
+                    <h2 class="sec-title">Perguntas comuns antes da consulta</h2>
+                    <p>Respostas diretas para facilitar o seu agendamento. Se tiver outra dúvida, é só chamar no WhatsApp.</p>
+                    <button type="button" class="btn-boutique btn-boutique--bronze" onclick="openHelenaWhatsApp('Olá! Tenho uma dúvida antes de agendar minha consulta com a Dra. Helena.')">
+                        Tirar Dúvida no WhatsApp
+                    </button>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item open">
+                        <button type="button" class="faq-q" aria-expanded="true">
+                            <span>Como funciona a primeira consulta de avaliação?</span>
+                            <span class="faq-plus">+</span>
+                        </button>
+                        <div class="faq-a">
+                            <p>Reservamos 1 hora exclusiva para conversar sobre o que você deseja melhorar, realizar exame clínico detalhado, fotos e escaneamento digital quando necessário, e apresentar seu plano de tratamento claro e transparente.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" aria-expanded="false">
+                            <span>O atendimento é particular ou aceita convênio?</span>
+                            <span class="faq-plus">+</span>
+                        </button>
+                        <div class="faq-a">
+                            <p>Nosso atendimento é particular para garantir tempo dedicado e materiais de primeira linha. Emitimos toda a documentação e nota fiscal completa para você solicitar reembolso junto ao seu plano de saúde.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" aria-expanded="false">
+                            <span>O clareamento ou a limpeza causam dor?</span>
+                            <span class="faq-plus">+</span>
+                        </button>
+                        <div class="faq-a">
+                            <p>Trabalhamos com protocolos suaves, água aquecida na limpeza e agentes dessensibilizantes no clareamento para que toda a experiência seja confortável, inclusive para pacientes com dentes sensíveis.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" aria-expanded="false">
+                            <span>Quais são as formas de pagamento?</span>
+                            <span class="faq-plus">+</span>
+                        </button>
+                        <div class="faq-a">
+                            <p>Aceitamos PIX com condição especial e parcelamento no cartão de crédito de acordo com o plano de tratamento escolhido.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Rápido & Localização -->
+        <section class="section" id="contato">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-card__left">
+                        <span class="kicker">CONTATO & LOCALIZAÇÃO</span>
+                        <h2 class="sec-title">Agende seu horário com facilidade</h2>
+                        <p class="contact-intro">
+                            Atendimento com hora marcada no coração dos Jardins. Escolha a forma mais prática de falar conosco:
+                        </p>
+
+                        <div class="contact-quick-btns">
+                            <button type="button" class="btn-boutique btn-boutique--wa btn-boutique--lg" onclick="openHelenaWhatsApp('Olá! Gostaria de verificar horários disponíveis com a Dra. Helena Monteiro.')">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span>Chamar no WhatsApp</span>
+                            </button>
+                            <a href="tel:+5511974102200" class="btn-boutique btn-boutique--outline btn-boutique--lg">
+                                Ligar: (11) 97410-2200
+                            </a>
+                        </div>
+
+                        <div class="address-rows">
+                            <button type="button" class="addr-row copy-trigger" data-copy="Alameda Lorena, 920 - Conj. 74, Jardins, São Paulo - SP" title="Clique para copiar">
+                                <small>ENDEREÇO (CLIQUE PARA COPIAR)</small>
+                                <strong>Alameda Lorena, 920 — Conj. 74, Jardins, São Paulo/SP</strong>
+                            </button>
+                            <div class="addr-row">
+                                <small>HORÁRIO DE ATENDIMENTO</small>
+                                <strong>Segunda a Sexta: 9h às 19h • Sábado: sob agendamento</strong>
+                            </div>
+                            <button type="button" class="addr-row copy-trigger" data-copy="contato@drahelenamonteiro.com.br" title="Clique para copiar">
+                                <small>E-MAIL & INSTAGRAM</small>
+                                <strong>contato@drahelenamonteiro.com.br • @drahelenamonteiro</strong>
+                            </button>
+                        </div>
+
+                        <form class="mini-form" id="helena-quick-form">
+                            <h4>Deixe seu contato para retorno rápido</h4>
+                            <div class="mini-form__grid">
+                                <input type="text" id="h-name" placeholder="Seu nome *" required>
+                                <input type="tel" id="h-phone" placeholder="Seu WhatsApp *" required>
+                            </div>
+                            <div class="mini-form__grid mini-form__grid--submit">
+                                <select id="h-topic" aria-label="Tratamento de interesse">
+                                    <option value="Primeira Consulta / Avaliação">Primeira Consulta / Avaliação</option>
+                                    <option value="Facetas / Lentes Estéticas">Facetas / Lentes Estéticas</option>
+                                    <option value="Clareamento Dental">Clareamento Dental</option>
+                                    <option value="Alinhadores Transparentes">Alinhadores Transparentes</option>
+                                    <option value="Limpeza / Profilaxia SPA">Limpeza / Profilaxia SPA</option>
+                                    <option value="Implantes / Bruxismo">Implantes / Bruxismo</option>
+                                </select>
+                                <button type="submit" class="btn-boutique btn-boutique--bronze">Solicitar Horário</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="contact-card__map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0185!2d-46.6665!3d-23.5678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c6760d88cf%3A0x8c1e7e9d3b8c0d0!2sAlameda%20Lorena%2C%20Jardim%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                            width="100%"
+                            height="100%"
+                            style="border:0; min-height: 440px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa Consultório Dra. Helena Monteiro nos Jardins">
+                        </iframe>
+                        <a href="https://maps.google.com/?q=Alameda+Lorena,+920,+Jardins,+Sao+Paulo" target="_blank" rel="noopener" class="map-floating-btn">
+                            Traçar rota no Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <div>
+                <strong>Dra. Helena Monteiro — Estúdio de Odontologia</strong>
+                <p>CRO-SP 132.890 • Alameda Lorena, 920, Conj. 74 — Jardins, São Paulo/SP</p>
+            </div>
+            <p class="footer-copy">© 2026 Dra. Helena Monteiro. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <button type="button" class="wa-pill-float" onclick="openHelenaWhatsApp('Olá! Vim pelo site e quero agendar minha consulta com a Dra. Helena Monteiro.')" aria-label="Agendar pelo WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>WhatsApp</span>
+    </button>
+
+    <div class="toast-area" id="toast-area" aria-live="polite"></div>
+
+    <script src="js/modelo2.js"></script>
+</body>
+</html>
