@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viga Forte — Madeiras, Portas, Materiais de Construção & Móveis</title>
+    <meta name="description" content="Comércio de madeiras selecionadas, portas maciças e pivotantes, materiais para construção e fabricação própria de móveis de madeira. Confira modelos e solicite seu orçamento.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Barra Superior de Utilidade -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__items">
+                <span class="topbar__item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Av. das Palmeiras, 480 — Centro, Cidade Modelo - UF
+                </span>
+                <span class="topbar__item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Seg a Sex: 07h30 às 18h • Sáb: 07h30 às 13h
+                </span>
+            </div>
+            <span class="topbar__badge">Entrega própria para sua obra</span>
+        </div>
+    </div>
+
+    <!-- Header Principal Fixo -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#inicio" class="brand" aria-label="Viga Forte Início">
+                <span class="brand__mark" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 7L12 3L21 7V10.5L12 6.5L3 10.5V7Z" fill="#F5B700"/>
+                        <path d="M5 12.2L12 9L19 12.2V15.4L12 12.2L5 15.4V12.2Z" fill="#FFFFFF"/>
+                        <path d="M7 17.2L12 15L17 17.2V20L12 17.8L7 20V17.2Z" fill="#F5B700"/>
+                    </svg>
+                </span>
+                <span class="brand__text">
+                    <strong>Viga <span>Forte</span></strong>
+                    <small>Madeiras &amp; Construção</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+                <ul class="nav__list">
+                    <li><a href="#servicos" class="nav__link">Serviços</a></li>
+                    <li><a href="#catalogo" class="nav__link">Fotos e Modelos</a></li>
+                    <li><a href="#marcenaria" class="nav__link">Marcenaria</a></li>
+                    <li><a href="#orcamento" class="nav__link">Orçamento</a></li>
+                    <li><a href="#localizacao" class="nav__link">Localização</a></li>
+                </ul>
+                <button type="button" class="nav__close" id="nav-close" aria-label="Fechar menu">&times;</button>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#orcamento" class="quote-pill" id="header-quote-pill" title="Ver itens na lista de orçamento">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+                        <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+                        <path d="M9 12h6"></path>
+                        <path d="M9 16h4"></path>
+                    </svg>
+                    <span>Orçamento</span>
+                    <span class="quote-pill__count" id="header-quote-count">0</span>
+                </a>
+
+                <a href="#orcamento" class="btn btn--primary btn--sm">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    <span class="header__cta-text">Pedir Orçamento</span>
+                </a>
+
+                <button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="hero__tag">
+                        <span class="hero__tag-dot"></span>
+                        Madeireira Completa • Pronta Entrega &amp; Sob Medida
+                    </span>
+
+                    <h1 class="hero__title">
+                        Madeira de verdade, <span>portas de alto padrão</span> e tudo para sua obra.
+                    </h1>
+
+                    <p class="hero__desc">
+                        Atuamos no comércio de madeiras selecionadas, portas e esquadrias, materiais para construção e fabricação própria de móveis de madeira. Veja os modelos e monte seu orçamento em minutos.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#orcamento" class="btn btn--primary btn--lg">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                            Montar Orçamento Agora
+                        </a>
+                        <a href="#catalogo" class="btn btn--outline-light btn--lg">
+                            Ver Fotos e Modelos
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="hero__highlights">
+                        <div class="hero__stat">
+                            <strong>4 Frentes</strong>
+                            <span>Madeiras, Portas, Obra &amp; Móveis</span>
+                        </div>
+                        <div class="hero__stat">
+                            <strong>Pronta Entrega</strong>
+                            <span>Estoque completo para obra</span>
+                        </div>
+                        <div class="hero__stat">
+                            <strong>Sob Medida</strong>
+                            <span>Marcenaria e cortes especiais</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="hero__frame">
+                        <img src="images/hero-madeireira.jpg" alt="Depósito organizado com vigas, tábuas e madeiras selecionadas">
+                    </div>
+
+                    <div class="hero__floating-badge">
+                        <small>Atendimento</small>
+                        Orçamento Rápido
+                    </div>
+
+                    <div class="hero__floating-card">
+                        <div class="hero__floating-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <polyline points="9 12 11 14 15 10"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Madeira Seca e Selecionada</strong>
+                            <span>Qualidade estrutural do telhado ao móvel planejado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faixa Amarela de Assinatura -->
+        <div class="yellow-ribbon" aria-label="Categorias em destaque">
+            <div class="container yellow-ribbon__inner">
+                <a href="#catalogo" class="ribbon-chip" data-quick-filter="madeiras">Vigas, Caibros &amp; Ripas</a>
+                <span class="ribbon-sep" aria-hidden="true"></span>
+                <a href="#catalogo" class="ribbon-chip" data-quick-filter="portas">Portas Pivotantes</a>
+                <span class="ribbon-sep" aria-hidden="true"></span>
+                <a href="#catalogo" class="ribbon-chip" data-quick-filter="portas">Portas Maciças &amp; Batentes</a>
+                <span class="ribbon-sep" aria-hidden="true"></span>
+                <a href="#catalogo" class="ribbon-chip" data-quick-filter="construcao">Materiais de Construção</a>
+                <span class="ribbon-sep" aria-hidden="true"></span>
+                <a href="#catalogo" class="ribbon-chip" data-quick-filter="moveis">Móveis de Madeira sob Medida</a>
+                <span class="ribbon-sep" aria-hidden="true"></span>
+                <a href="#orcamento" class="ribbon-chip">Pedido de Orçamento Online</a>
+            </div>
+        </div>
+
+        <!-- SERVIÇOS — 4 FRENTES DE ATUAÇÃO -->
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-header section-header--split">
+                    <div>
+                        <span class="eyebrow">Solução Completa em Um Só Lugar</span>
+                        <h2 class="section-title">Do telhado aos <span>móveis da sua casa</span>.</h2>
+                        <p class="section-desc">
+                            Reunimos estoque completo de madeiras, portas prontas, materiais para construção e marcenaria própria para acelerar sua obra com padrão superior.
+                        </p>
+                    </div>
+                    <a href="#orcamento" class="btn btn--dark">Solicitar Cotação Completa</a>
+                </div>
+
+                <div class="services-grid">
+                    <!-- 01 Madeiras -->
+                    <article class="service-card reveal">
+                        <div class="service-card__media">
+                            <img src="images/madeiras-estruturais.jpg" alt="Vigas, caibros, ripas e tábuas de madeira selecionada" loading="lazy">
+                            <span class="service-card__num">01 • MADEIRAS</span>
+                        </div>
+                        <div class="service-card__body">
+                            <div>
+                                <h3 class="service-card__title">Comércio de Madeiras</h3>
+                                <p class="service-card__desc">
+                                    Madeiramento estrutural e beneficiado com alto rigor de seleção, alinhamento e durabilidade.
+                                </p>
+                                <ul class="service-card__list">
+                                    <li>Vigas, linhas, caibros e ripas para telhado</li>
+                                    <li>Tábuas, pranchas, forros e decks</li>
+                                    <li>Corte e aparelhamento na medida da obra</li>
+                                </ul>
+                            </div>
+                            <div class="service-card__footer">
+                                <button type="button" class="link-arrow" data-add-quick="Madeiramento para Telhado (Vigas/Caibros/Ripas)" data-add-cat="Madeiras">
+                                    Orçar madeiras
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 02 Portas -->
+                    <article class="service-card reveal">
+                        <div class="service-card__media">
+                            <img src="images/porta-pivotante.jpg" alt="Porta pivotante de madeira maciça com puxador preto" loading="lazy">
+                            <span class="service-card__num">02 • PORTAS</span>
+                        </div>
+                        <div class="service-card__body">
+                            <div>
+                                <h3 class="service-card__title">Portas e Esquadrias</h3>
+                                <p class="service-card__desc">
+                                    Modelos para entrada principal e ambientes internos com encaixe perfeito e acabamento refinado.
+                                </p>
+                                <ul class="service-card__list">
+                                    <li>Portas pivotantes ripadas e contemporâneas</li>
+                                    <li>Portas maciças almofadadas e lisas</li>
+                                    <li>Batentes (forras), guarnições e janelas</li>
+                                </ul>
+                            </div>
+                            <div class="service-card__footer">
+                                <button type="button" class="link-arrow" data-add-quick="Portas Maciças / Pivotantes com Batente" data-add-cat="Portas">
+                                    Orçar portas
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 Construção -->
+                    <article class="service-card reveal">
+                        <div class="service-card__media">
+                            <img src="images/materiais-construcao.jpg" alt="Materiais para construção, telhas, ferragens e vernizes" loading="lazy">
+                            <span class="service-card__num">03 • CONSTRUÇÃO</span>
+                        </div>
+                        <div class="service-card__body">
+                            <div>
+                                <h3 class="service-card__title">Materiais para Construção</h3>
+                                <p class="service-card__desc">
+                                    Insumos essenciais para cobertura, instalação e proteção da madeira sem precisar rodar a cidade.
+                                </p>
+                                <ul class="service-card__list">
+                                    <li>Telhas, cumeeiras e acessórios de cobertura</li>
+                                    <li>Vernizes, seladores, stains e colas técnicas</li>
+                                    <li>Fechaduras, dobradiças, pregos e parafusos</li>
+                                </ul>
+                            </div>
+                            <div class="service-card__footer">
+                                <button type="button" class="link-arrow" data-add-quick="Materiais de Construção, Ferragens e Vernizes" data-add-cat="Construção">
+                                    Orçar materiais
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04 Móveis -->
+                    <article class="service-card reveal">
+                        <div class="service-card__media">
+                            <img src="images/moveis-mesa.jpg" alt="Mesa rústica de madeira maciça de fabricação própria" loading="lazy">
+                            <span class="service-card__num">04 • MÓVEIS</span>
+                        </div>
+                        <div class="service-card__body">
+                            <div>
+                                <h3 class="service-card__title">Fabricação de Móveis de Madeira</h3>
+                                <p class="service-card__desc">
+                                    Marcenaria própria produzindo peças exclusivas em madeira maciça com acabamento duradouro.
+                                </p>
+                                <ul class="service-card__list">
+                                    <li>Mesas rústicas, bancadas e bancos sob medida</li>
+                                    <li>Aparadores, racks e painéis ripados</li>
+                                    <li>Projetos personalizados para residências e comércios</li>
+                                </ul>
+                            </div>
+                            <div class="service-card__footer">
+                                <button type="button" class="link-arrow" data-add-quick="Móvel de Madeira Sob Medida (Marcenaria)" data-add-cat="Móveis">
+                                    Orçar móvel sob medida
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATÁLOGO INTERATIVO — FOTOS E MODELOS -->
+        <section class="section section--alt" id="catalogo">
+            <div class="container">
+                <div class="section-header section-header--split">
+                    <div>
+                        <span class="eyebrow">Fotos e Modelos</span>
+                        <h2 class="section-title">Explore nosso <span>catálogo de modelos</span>.</h2>
+                        <p class="section-desc">
+                            Clique em qualquer foto para ampliar os detalhes ou adicione os modelos desejados direto na sua lista de orçamento.
+                        </p>
+                    </div>
+
+                    <div class="catalog-filters" role="tablist" aria-label="Filtrar modelos por categoria">
+                        <button type="button" class="filter-btn is-active" data-filter="todos">Todos (6)</button>
+                        <button type="button" class="filter-btn" data-filter="madeiras">Madeiras</button>
+                        <button type="button" class="filter-btn" data-filter="portas">Portas</button>
+                        <button type="button" class="filter-btn" data-filter="moveis">Móveis</button>
+                        <button type="button" class="filter-btn" data-filter="construcao">Construção</button>
+                    </div>
+                </div>
+
+                <div class="catalog-grid" id="catalog-grid">
+                    <!-- Os cards são renderizados dinamicamente pelo JS para manter total sincronia com o Lightbox e a Lista de Orçamento -->
+                </div>
+            </div>
+        </section>
+
+        <!-- MARCENARIA PRÓPRIA -->
+        <section class="section section--dark" id="marcenaria">
+            <div class="container workshop-grid">
+                <div class="workshop-media reveal">
+                    <div class="workshop-media__img">
+                        <img src="images/marcenaria-oficina.jpg" alt="Marceneiro dando acabamento manual em tampo de madeira maciça" loading="lazy">
+                    </div>
+                    <div class="workshop-media__tag">
+                        <strong>Fabricação Própria</strong>
+                        <span>Direto da nossa marcenaria para o seu ambiente, sem intermediários.</span>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <span class="eyebrow eyebrow--dark">Marcenaria Artesanal &amp; Sob Medida</span>
+                    <h2 class="section-title section-title--light">
+                        Seu móvel de madeira feito <span>exatamente como você imaginou</span>.
+                    </h2>
+                    <p class="section-desc section-desc--light">
+                        Unimos a seleção direta da madeira no nosso depósito ao acabamento cuidadoso de marceneiros experientes. Ideal para mesas de jantar, áreas gourmet, aparadores e portas especiais.
+                    </p>
+
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <span class="process-step__num">01</span>
+                            <div>
+                                <h3>Escolha o modelo ou envie sua referência</h3>
+                                <p>Selecione um modelo do catálogo ou traga uma foto e as medidas aproximadas do seu espaço.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <span class="process-step__num">02</span>
+                            <div>
+                                <h3>Defina madeira, tom e acabamento</h3>
+                                <p>Ajudamos a escolher a melhor madeira e o verniz ideal (fosco, acetinado ou brilhante) para uso interno ou externo.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <span class="process-step__num">03</span>
+                            <div>
+                                <h3>Produção controlada e entrega segura</h3>
+                                <p>Fabricamos em oficina própria com prazo combinado e entregamos pronto para valorizar seu ambiente.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#orcamento" class="btn btn--primary btn--lg" data-select-category="Móveis Sob Medida">
+                        Solicitar Projeto Sob Medida
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header section-header--center">
+                    <span class="eyebrow">Por que escolher a Viga Forte</span>
+                    <h2 class="section-title">Compromisso do <span>orçamento à entrega</span>.</h2>
+                    <p class="section-desc">
+                        Atendimento próximo para clientes finais, construtores, carpinteiros e arquitetos que exigem pontualidade e material confiável.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Madeira Selecionada</h3>
+                        <p>Peças armazenadas corretamente, alinhadas e com excelente resistência mecânica para estruturas e acabamentos.</p>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <h3>Corte e Beneficiamento</h3>
+                        <p>Entregamos vigas, pranchas e tábuas aparelhadas e cortadas sob medida para reduzir desperdício na sua obra.</p>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                        </div>
+                        <h3>Entrega Rápida na Obra</h3>
+                        <p>Frota própria preparada para transportar madeiramentos longos, portas embaladas e materiais pesados com segurança.</p>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Orçamento Transparente</h3>
+                        <p>Cotação detalhada item por item, condições facilitadas de pagamento e atendimento direto pelo WhatsApp.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PEDIDOS DE ORÇAMENTO INTERATIVO -->
+        <section class="section section--alt" id="orcamento">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Pedido de Orçamento</span>
+                    <h2 class="section-title">Monte sua lista e <span>receba a cotação rápida</span>.</h2>
+                    <p class="section-desc">
+                        Adicione modelos do catálogo ou itens rápidos abaixo, informe os dados da sua obra e gere o resumo formatado para envio imediato.
+                    </p>
+                </div>
+
+                <div class="quote-layout">
+                    <!-- Coluna Esquerda: Lista Dinâmica de Itens -->
+                    <aside class="quote-summary-box">
+                        <div class="quote-summary-box__head">
+                            <h3>Itens da sua cotação (<span id="summary-count">0</span>)</h3>
+                            <button type="button" class="quote-clear-btn" id="clear-quote-btn">Limpar lista</button>
+                        </div>
+
+                        <div class="quote-items-list" id="quote-items-list">
+                            <!-- Preenchido via JS -->
+                        </div>
+
+                        <div class="quick-add-wrap">
+                            <span class="quick-add-label">Adicionar itens rápidos:</span>
+                            <div class="quick-add-chips">
+                                <button type="button" class="quick-chip" data-add-quick="Madeiramento para Telhado" data-add-cat="Madeiras">+ Madeiramento Telhado</button>
+                                <button type="button" class="quick-chip" data-add-quick="Vigas e Caibros Aparelhados" data-add-cat="Madeiras">+ Vigas e Caibros</button>
+                                <button type="button" class="quick-chip" data-add-quick="Porta Pivotante Maciça" data-add-cat="Portas">+ Porta Pivotante</button>
+                                <button type="button" class="quick-chip" data-add-quick="Kit Batente + Guarnição" data-add-cat="Portas">+ Batente e Guarnição</button>
+                                <button type="button" class="quick-chip" data-add-quick="Telhas + Pregos e Parafusos" data-add-cat="Construção">+ Telhas e Ferragens</button>
+                                <button type="button" class="quick-chip" data-add-quick="Mesa de Madeira Sob Medida" data-add-cat="Móveis">+ Mesa Sob Medida</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Coluna Direita: Formulário de Pedido -->
+                    <div class="quote-form-card">
+                        <h3>Dados para retorno do orçamento</h3>
+                        <p>Preencha em menos de 1 minuto. Nosso time responde rapidamente com valores e prazo.</p>
+
+                        <form id="quote-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="client-name">Seu nome *</label>
+                                    <input type="text" id="client-name" class="form-control" placeholder="Ex.: Carlos Eduardo" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="client-phone">WhatsApp / Telefone *</label>
+                                    <input type="tel" id="client-phone" class="form-control" placeholder="(00) 99999-0000" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="client-category">Frente principal do pedido</label>
+                                    <select id="client-category" class="form-control">
+                                        <option value="Comércio de Madeiras">Comércio de Madeiras (Vigas, Caibros, Tábuas)</option>
+                                        <option value="Portas e Esquadrias">Portas e Esquadrias (Pivotantes, Maciças, Batentes)</option>
+                                        <option value="Materiais para Construção">Materiais para Construção &amp; Ferragens</option>
+                                        <option value="Móveis Sob Medida">Fabricação de Móveis de Madeira</option>
+                                        <option value="Obra Completa (Vários itens)">Obra Completa (Vários itens)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Recebimento</label>
+                                    <div class="radio-pills">
+                                        <label class="radio-pill">
+                                            <input type="radio" name="delivery" value="Entrega no endereço da obra" checked>
+                                            <span>Entrega na obra</span>
+                                        </label>
+                                        <label class="radio-pill">
+                                            <input type="radio" name="delivery" value="Retirada no depósito">
+                                            <span>Retirar na loja</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label for="client-notes">Medidas, quantidades ou detalhes do projeto</label>
+                                    <textarea id="client-notes" class="form-control" placeholder="Ex.: Preciso de madeiramento para telhado de 60m², 1 porta pivotante 1,00m x 2,10m e orçamento de mesa rústica para 8 lugares."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-footer">
+                                <button type="submit" class="btn btn--primary btn--lg btn--full">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                    </svg>
+                                    Gerar e Enviar Pedido de Orçamento
+                                </button>
+                                <span class="form-note">Sem compromisso • Você confere o resumo completo antes de enviar.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO & CONTATO (ENDEREÇO FICTÍCIO) -->
+        <section class="section" id="localizacao">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Venha Nos Visitar</span>
+                    <h2 class="section-title">Pátio amplo no <span>coração da cidade</span>.</h2>
+                    <p class="section-desc">
+                        Confira pessoalmente nossas madeiras, modelos de portas em exposição e peças fabricadas na marcenaria.
+                    </p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="location-card">
+                        <div class="contact-list">
+                            <div class="contact-row">
+                                <span class="contact-row__icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>Endereço Principal</strong>
+                                    <p>Av. das Palmeiras, 480 — Centro<br>Cidade Modelo - UF • CEP 00000-000</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-row">
+                                <span class="contact-row__icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>Horário de Funcionamento</strong>
+                                    <p>Segunda a Sexta: 07h30 às 18h00<br>Sábado: 07h30 às 13h00</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-row">
+                                <span class="contact-row__icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>WhatsApp &amp; Vendas</strong>
+                                    <p><a href="#orcamento" id="contact-wa-link">(00) 99999-0000</a> • atendimento rápido</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-row">
+                                <span class="contact-row__icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>E-mail &amp; Redes</strong>
+                                    <p>contato@vigafortemadeiras.com.br<br>@vigaforte.madeiras</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="location-actions">
+                            <button type="button" class="btn btn--primary" id="open-direct-wa">
+                                Chamar no WhatsApp
+                            </button>
+                            <button type="button" class="btn btn--outline-dark" id="copy-address-btn">
+                                Copiar Endereço
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cartão de Mapa Arquitetônico Ilustrativo -->
+                    <div class="map-showcase" aria-label="Mapa ilustrativo de localização">
+                        <svg class="map-showcase__grid" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true">
+                            <defs>
+                                <pattern id="streetGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+                                    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#F5B700" stroke-width="0.6" stroke-opacity="0.38"/>
+                                </pattern>
+                            </defs>
+                            <rect width="600" height="420" fill="url(#streetGrid)"/>
+                            <path d="M0 110 L600 185" stroke="#F5B700" stroke-width="4" stroke-opacity="0.5"/>
+                            <path d="M180 0 L245 420" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.25"/>
+                            <path d="M420 0 L370 420" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.2"/>
+                            <path d="M0 310 L600 250" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.22"/>
+                        </svg>
+
+                        <div class="map-showcase__top">
+                            <span class="map-chip">Localização Central • Fácil Acesso</span>
+                            <span class="map-chip">Área para Carga e Descarga</span>
+                        </div>
+
+                        <div class="map-pin-stage">
+                            <div class="map-pin" aria-hidden="true">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 8L12 4L21 8V11L12 7L3 11V8Z" fill="#151311"/>
+                                    <path d="M6 13L12 10.3L18 13V16L12 13.3L6 16V13Z" fill="#151311"/>
+                                </svg>
+                            </div>
+                            <div class="map-pin-label">
+                                <strong>Viga Forte Madeiras</strong>
+                                <span>Av. das Palmeiras, 480 — Centro</span>
+                            </div>
+                        </div>
+
+                        <div class="map-showcase__bottom">
+                            <div>
+                                <strong>Mapa integrado na versão final</strong>
+                                <span>Substituível pelo pin exato da sua loja no Google Maps.</span>
+                            </div>
+                            <a href="#orcamento" class="btn btn--primary btn--sm">Agendar Visita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="#inicio" class="brand">
+                        <span class="brand__mark" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 7L12 3L21 7V10.5L12 6.5L3 10.5V7Z" fill="#F5B700"/>
+                                <path d="M5 12.2L12 9L19 12.2V15.4L12 12.2L5 15.4V12.2Z" fill="#FFFFFF"/>
+                                <path d="M7 17.2L12 15L17 17.2V20L12 17.8L7 20V17.2Z" fill="#F5B700"/>
+                            </svg>
+                        </span>
+                        <span class="brand__text">
+                            <strong>Viga <span>Forte</span></strong>
+                            <small>Madeiras &amp; Construção</small>
+                        </span>
+                    </a>
+                    <p class="footer__brand-desc">
+                        Comércio de madeiras, portas, materiais para construção e fabricação própria de móveis de madeira com atendimento ágil e entrega segura.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Navegação</h4>
+                    <ul class="footer__links">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Nossos Serviços</a></li>
+                        <li><a href="#catalogo">Fotos e Modelos</a></li>
+                        <li><a href="#marcenaria">Marcenaria Própria</a></li>
+                        <li><a href="#orcamento">Pedir Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Linhas</h4>
+                    <ul class="footer__links">
+                        <li><a href="#catalogo" data-quick-filter="madeiras">Madeiras Estruturais</a></li>
+                        <li><a href="#catalogo" data-quick-filter="portas">Portas Pivotantes e Maciças</a></li>
+                        <li><a href="#catalogo" data-quick-filter="construcao">Materiais de Construção</a></li>
+                        <li><a href="#catalogo" data-quick-filter="moveis">Móveis de Madeira</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Contato</h4>
+                    <ul class="footer__links">
+                        <li>Av. das Palmeiras, 480 — Centro</li>
+                        <li>Cidade Modelo - UF</li>
+                        <li>(00) 99999-0000</li>
+                        <li>contato@vigafortemadeiras.com.br</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>&copy; 2026 Viga Forte Madeiras &amp; Construção. Todos os direitos reservados.</span>
+                <span class="footer__demo-note">Proposta visual demonstrativa • Marca e endereço fictícios</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Pilha Flutuante: Barra de Orçamento + Botão WhatsApp -->
+    <div class="floating-stack">
+        <a href="#orcamento" class="floating-quote-bar" id="floating-quote-bar">
+            <span class="count-dot" id="floating-quote-count">0</span>
+            <span>Finalizar orçamento</span>
+        </a>
+
+        <button type="button" class="floating-wa" id="floating-wa-btn" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Modal Lightbox de Detalhes do Modelo -->
+    <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+        <div class="modal__dialog">
+            <button type="button" class="modal__close" data-close-modal="product-modal" aria-label="Fechar janela">&times;</button>
+            <div class="modal-product">
+                <div class="modal-product__media">
+                    <img id="modal-product-img" src="" alt="">
+                </div>
+                <div class="modal-product__body">
+                    <div>
+                        <span class="badge badge--yellow" id="modal-product-cat"></span>
+                        <h3 id="modal-product-title"></h3>
+                        <p id="modal-product-desc"></p>
+                        <ul class="modal-specs" id="modal-product-specs"></ul>
+                    </div>
+
+                    <div class="modal-product__actions">
+                        <button type="button" class="btn btn--primary btn--full" id="modal-add-quote-btn">
+                            Adicionar ao Orçamento
+                        </button>
+                        <a href="#orcamento" class="btn btn--outline-dark btn--full" data-close-modal="product-modal">
+                            Ir para o Formulário de Orçamento
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Confirmação / Resumo do Orçamento -->
+    <div class="modal" id="quote-confirm-modal" role="dialog" aria-modal="true" aria-labelledby="quote-confirm-title">
+        <div class="modal__dialog modal__dialog--narrow">
+            <button type="button" class="modal__close" data-close-modal="quote-confirm-modal" aria-label="Fechar janela">&times;</button>
+            <div class="modal-quote">
+                <div class="modal-quote__icon" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <h3 id="quote-confirm-title">Pedido de orçamento pronto!</h3>
+                <p>Confira abaixo a mensagem formatada com todos os detalhes. Você pode enviar direto para o WhatsApp ou copiar o resumo.</p>
+
+                <pre class="quote-preview-text" id="quote-preview-text"></pre>
+
+                <div class="modal-quote__actions">
+                    <button type="button" class="btn btn--whatsapp btn--full" id="confirm-send-wa">
+                        Enviar no WhatsApp
+                    </button>
+                    <button type="button" class="btn btn--dark btn--full" id="confirm-copy-text">
+                        Copiar Resumo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast de Notificação -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
